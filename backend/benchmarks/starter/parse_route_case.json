@@ -1,0 +1,7 @@
+{
+  "case_id": "parse-route-001",
+  "title": "城市交通拥堵治理问题",
+  "input_problem_text": "城市交通拥堵治理问题\n背景：某市希望分析高峰时段拥堵成因并提出治理方案。\n问题一：根据历史流量数据分析拥堵的主要影响因素。\n问题二：设计一个能够预测未来一周高峰拥堵指数的模型。",
+  "expected_question_count": 2,
+  "tags": ["parse", "route"]
+}

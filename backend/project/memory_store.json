@@ -1,0 +1,3403 @@
+[
+  {
+    "memory_id": "e922a366-9544-439c-aafb-2aa0ffaa568e",
+    "task_id": "benchmark-mini-001",
+    "category": "route",
+    "text": "Primary Evidence-Driven Route 基于问题类型匹配建模方法，优先保证可验证性、可解释性和论文完成度。",
+    "metadata": {
+      "route_id": "b4d27b67-1187-40fe-8ee5-3ad1ada835d0",
+      "score": 0.82
+    }
+  },
+  {
+    "memory_id": "7ac1a24d-e63c-4313-bf46-0b2d95234f70",
+    "task_id": "benchmark-mini-001",
+    "category": "route",
+    "text": "Conservative Baseline Route 优先使用简单统计与规则化方法，确保在有限时间内交付稳定结果。",
+    "metadata": {
+      "route_id": "f06d34ad-ecfc-4ee9-845e-fc54241c470a",
+      "score": 0.65
+    }
+  },
+  {
+    "memory_id": "7e17272a-c8a6-4322-aa56-8f25b652077b",
+    "task_id": "benchmark-mini-001",
+    "category": "experiment",
+    "text": "ques1 Mock code execution completed for ques1. ",
+    "metadata": {
+      "experiment_id": "f5023a4b-89b5-4c50-860a-46a126d2b5e0"
+    }
+  },
+  {
+    "memory_id": "f0a17e4f-3a3a-4f40-a0b5-021c1e32265c",
+    "task_id": "benchmark-mini-001",
+    "category": "experiment",
+    "text": "eda Mock code execution completed for eda. ",
+    "metadata": {
+      "experiment_id": "9b02cb41-366c-4daf-8fee-121152480b97"
+    }
+  },
+  {
+    "memory_id": "8d1f0d4d-3673-4f4d-b350-9d7af481d2cb",
+    "task_id": "benchmark-mini-001",
+    "category": "experiment",
+    "text": "sensitivity_analysis Mock code execution completed for sensitivity_analysis. ",
+    "metadata": {
+      "experiment_id": "8c90b294-3b20-4bae-a891-449c564ff816"
+    }
+  },
+  {
+    "memory_id": "3a29cc16-069b-4f5c-8966-c47de749241a",
+    "task_id": "benchmark-mini-001",
+    "category": "paper_structure",
+    "text": "标题、摘要与关键词 本节围绕“标题、摘要与关键词”展开，当前为最小可用草稿。",
+    "metadata": {
+      "section_key": "firstPage"
+    }
+  },
+  {
+    "memory_id": "82a32b26-f678-497b-822c-9520418ca8af",
+    "task_id": "benchmark-mini-001",
+    "category": "paper_structure",
+    "text": "问题重述 最小案例",
+    "metadata": {
+      "section_key": "RepeatQues"
+    }
+  },
+  {
+    "memory_id": "2bd65a4f-a47b-438e-82d6-e181b08e219c",
+    "task_id": "benchmark-mini-001",
+    "category": "paper_structure",
+    "text": "问题分析 本节围绕“问题分析”展开，当前为最小可用草稿。",
+    "metadata": {
+      "section_key": "analysisQues"
+    }
+  },
+  {
+    "memory_id": "b1e08e5f-5c73-41b2-9e53-9410f124e171",
+    "task_id": "benchmark-mini-001",
+    "category": "paper_structure",
+    "text": "模型假设 - 题目提供的数据真实可靠，且能代表研究对象的主要特征。\n- 未明确给出的外部冲击因素在建模周期内保持稳定。\n- 数据预处理不会改变总体规律，只用于消除明显异常与缺失。",
+    "metadata": {
+      "section_key": "modelAssumption"
+    }
+  },
+  {
+    "memory_id": "296be292-29c3-4b19-8b74-30315a3ca2f0",
+    "task_id": "benchmark-mini-001",
+    "category": "paper_structure",
+    "text": "符号说明与数据预处理 本节围绕“符号说明与数据预处理”展开，当前为最小可用草稿。",
+    "metadata": {
+      "section_key": "symbol"
+    }
+  },
+  {
+    "memory_id": "ddc2d008-8e19-4cc3-a8bf-329b92fdd1a5",
+    "task_id": "benchmark-mini-001",
+    "category": "paper_structure",
+    "text": "描述性统计与EDA Mock code execution completed for eda.",
+    "metadata": {
+      "section_key": "eda"
+    }
+  },
+  {
+    "memory_id": "b0113127-229f-4a96-899f-75238f87da9b",
+    "task_id": "benchmark-mini-001",
+    "category": "paper_structure",
+    "text": "问题1模型的建立与求解 Mock code execution completed for ques1.",
+    "metadata": {
+      "section_key": "ques1"
+    }
+  },
+  {
+    "memory_id": "49fcd13e-1c56-453f-8d39-3084ce799e73",
+    "task_id": "benchmark-mini-001",
+    "category": "paper_structure",
+    "text": "敏感性分析 Mock code execution completed for sensitivity_analysis.",
+    "metadata": {
+      "section_key": "sensitivity_analysis"
+    }
+  },
+  {
+    "memory_id": "f9409099-f765-4fc5-8c16-91ae987cec7f",
+    "task_id": "benchmark-mini-001",
+    "category": "paper_structure",
+    "text": "模型评价 本节围绕“模型评价”展开，当前为最小可用草稿。",
+    "metadata": {
+      "section_key": "judge"
+    }
+  },
+  {
+    "memory_id": "8eda6e58-4c4a-428f-ab71-19d20149c73c",
+    "task_id": "benchmark-mini-001",
+    "category": "reference",
+    "text": "Mock Paper 1: 最小案例 最小案例",
+    "metadata": {
+      "reference_id": "92ca5c16-8047-4a29-89e5-91780f17f011"
+    }
+  },
+  {
+    "memory_id": "c40dd098-949e-44f8-81a0-e255eebf6631",
+    "task_id": "benchmark-mini-001",
+    "category": "reference",
+    "text": "Mock Paper 2: 最小案例 最小案例",
+    "metadata": {
+      "reference_id": "81eca6d5-125b-4a9d-abf0-338472f1865c"
+    }
+  },
+  {
+    "memory_id": "31362075-e9ae-4f04-a916-bdaebd743858",
+    "task_id": "benchmark-mini-001",
+    "category": "reference",
+    "text": "Mock Paper 3: 最小案例 最小案例",
+    "metadata": {
+      "reference_id": "ac3a256d-188c-4c09-a328-ce968d0bbdff"
+    }
+  },
+  {
+    "memory_id": "5d91cd35-b704-4230-983d-00b76fa3bb93",
+    "task_id": "benchmark-mini-001",
+    "category": "reference",
+    "text": "Mock Paper 4: 最小案例 最小案例",
+    "metadata": {
+      "reference_id": "cbc7c66c-74b1-47eb-a0c1-2b62a55d5a32"
+    }
+  },
+  {
+    "memory_id": "aeda98d6-ccfd-47dc-b6f4-fc37b05ffb60",
+    "task_id": "benchmark-mini-001",
+    "category": "reference",
+    "text": "Mock Paper 5: 最小案例 最小案例",
+    "metadata": {
+      "reference_id": "08b00a0d-790f-4c16-98e3-d98a407eeec0"
+    }
+  },
+  {
+    "memory_id": "d2d4ba38-3fc8-479f-872c-68ac43862b34",
+    "task_id": "benchmark-mini-001",
+    "category": "reference",
+    "text": "Mock Paper 1: 分析样本。 分析样本。",
+    "metadata": {
+      "reference_id": "eaad3cfa-78a2-4547-8227-e90d2610a78e"
+    }
+  },
+  {
+    "memory_id": "7727b3d8-61d5-48d7-9b18-6975bf5ccb3a",
+    "task_id": "benchmark-mini-001",
+    "category": "reference",
+    "text": "Mock Paper 2: 分析样本。 分析样本。",
+    "metadata": {
+      "reference_id": "3d5f15e0-a910-4d5f-8679-9bb21ed278d1"
+    }
+  },
+  {
+    "memory_id": "97cf2d68-59eb-46a8-ae97-3907a93a0d64",
+    "task_id": "benchmark-mini-001",
+    "category": "reference",
+    "text": "Mock Paper 3: 分析样本。 分析样本。",
+    "metadata": {
+      "reference_id": "93e76aa2-2d44-4e87-ba20-4e9132d17bff"
+    }
+  },
+  {
+    "memory_id": "30a20580-ef97-4ae2-9fc6-5cd2435bd265",
+    "task_id": "benchmark-mini-001",
+    "category": "reference",
+    "text": "Mock Paper 4: 分析样本。 分析样本。",
+    "metadata": {
+      "reference_id": "a1699a1b-56eb-49aa-9228-96bc43e4fdc8"
+    }
+  },
+  {
+    "memory_id": "bbfce80b-53b1-4064-af28-02f8855b9fbb",
+    "task_id": "benchmark-mini-001",
+    "category": "reference",
+    "text": "Mock Paper 5: 分析样本。 分析样本。",
+    "metadata": {
+      "reference_id": "b06165ff-fe14-487a-b53b-37a0baf6e96b"
+    }
+  },
+  {
+    "memory_id": "60ca74c4-1091-45a2-a21f-bdef25d38561",
+    "task_id": "benchmark-mini-001",
+    "category": "route",
+    "text": "Primary Evidence-Driven Route 基于问题类型匹配建模方法，优先保证可验证性、可解释性和论文完成度。",
+    "metadata": {
+      "route_id": "06144ce6-dbc4-4e50-804d-6d2db03f7c24",
+      "score": 0.82
+    }
+  },
+  {
+    "memory_id": "3f7c00f7-f0b6-4604-a748-e2c2c31df8ad",
+    "task_id": "benchmark-mini-001",
+    "category": "route",
+    "text": "Conservative Baseline Route 优先使用简单统计与规则化方法，确保在有限时间内交付稳定结果。",
+    "metadata": {
+      "route_id": "fb63462a-f847-4e5e-a0e0-652cb32721d4",
+      "score": 0.65
+    }
+  },
+  {
+    "memory_id": "f1ca176a-ba5e-4223-94f1-bdaee02d6945",
+    "task_id": "benchmark-mini-001",
+    "category": "experiment",
+    "text": "ques1 Mock code execution completed for ques1. ",
+    "metadata": {
+      "experiment_id": "8da9d750-b26b-4b2d-91d6-8e4bf7a736cd"
+    }
+  },
+  {
+    "memory_id": "f4308508-16d2-43b8-9f8c-582ced1b7e2a",
+    "task_id": "benchmark-mini-001",
+    "category": "experiment",
+    "text": "eda Mock code execution completed for eda. ",
+    "metadata": {
+      "experiment_id": "b845a1e9-5ecb-4d8f-a6b9-daa4bdae427b"
+    }
+  },
+  {
+    "memory_id": "b7a10bba-d0e0-469e-ba1d-1fff4d739c13",
+    "task_id": "benchmark-mini-001",
+    "category": "experiment",
+    "text": "sensitivity_analysis Mock code execution completed for sensitivity_analysis. ",
+    "metadata": {
+      "experiment_id": "f3053bc1-f243-4de3-8751-6aece2f79ef3"
+    }
+  },
+  {
+    "memory_id": "d0db8ab6-f751-4cae-94d7-7f65c790fc2d",
+    "task_id": "benchmark-mini-001",
+    "category": "paper_structure",
+    "text": "标题、摘要与关键词 本节围绕“标题、摘要与关键词”展开，当前为最小可用草稿。",
+    "metadata": {
+      "section_key": "firstPage"
+    }
+  },
+  {
+    "memory_id": "5150e9bb-d38a-4632-b536-bf497905c180",
+    "task_id": "benchmark-mini-001",
+    "category": "paper_structure",
+    "text": "问题重述 最小案例",
+    "metadata": {
+      "section_key": "RepeatQues"
+    }
+  },
+  {
+    "memory_id": "f9162ea6-c5d9-4962-acc8-c2206c37e778",
+    "task_id": "benchmark-mini-001",
+    "category": "paper_structure",
+    "text": "问题分析 本节围绕“问题分析”展开，当前为最小可用草稿。",
+    "metadata": {
+      "section_key": "analysisQues"
+    }
+  },
+  {
+    "memory_id": "8aeef87c-1243-4d2a-b9b5-5a74b381ce52",
+    "task_id": "benchmark-mini-001",
+    "category": "paper_structure",
+    "text": "模型假设 - 题目提供的数据真实可靠，且能代表研究对象的主要特征。\n- 未明确给出的外部冲击因素在建模周期内保持稳定。\n- 数据预处理不会改变总体规律，只用于消除明显异常与缺失。",
+    "metadata": {
+      "section_key": "modelAssumption"
+    }
+  },
+  {
+    "memory_id": "cbf00925-e79a-4a99-89fc-001713a7ebb9",
+    "task_id": "benchmark-mini-001",
+    "category": "paper_structure",
+    "text": "符号说明与数据预处理 本节围绕“符号说明与数据预处理”展开，当前为最小可用草稿。",
+    "metadata": {
+      "section_key": "symbol"
+    }
+  },
+  {
+    "memory_id": "77b8ad5e-480f-46ea-a90a-68d917bd2632",
+    "task_id": "benchmark-mini-001",
+    "category": "paper_structure",
+    "text": "描述性统计与EDA Mock code execution completed for eda.",
+    "metadata": {
+      "section_key": "eda"
+    }
+  },
+  {
+    "memory_id": "6e463a8d-83eb-4c03-9429-8ab273d70b81",
+    "task_id": "benchmark-mini-001",
+    "category": "paper_structure",
+    "text": "问题1模型的建立与求解 Mock code execution completed for ques1.",
+    "metadata": {
+      "section_key": "ques1"
+    }
+  },
+  {
+    "memory_id": "c7063c36-7739-485a-ae13-c7e1f4efd8e7",
+    "task_id": "benchmark-mini-001",
+    "category": "paper_structure",
+    "text": "敏感性分析 Mock code execution completed for sensitivity_analysis.",
+    "metadata": {
+      "section_key": "sensitivity_analysis"
+    }
+  },
+  {
+    "memory_id": "8fb77887-8838-4c6b-9a65-ae6062773440",
+    "task_id": "benchmark-mini-001",
+    "category": "paper_structure",
+    "text": "模型评价 本节围绕“模型评价”展开，当前为最小可用草稿。",
+    "metadata": {
+      "section_key": "judge"
+    }
+  },
+  {
+    "memory_id": "1bb30bfd-c256-447e-be72-95155ab3c8c3",
+    "task_id": "benchmark-mini-001",
+    "category": "reference",
+    "text": "Mock Paper 1: 最小案例 最小案例",
+    "metadata": {
+      "reference_id": "f6484b9c-fe8c-4632-a3f2-6976f7aa1686"
+    }
+  },
+  {
+    "memory_id": "052d7bcd-dbb4-4313-acca-ad8a90a1928f",
+    "task_id": "benchmark-mini-001",
+    "category": "reference",
+    "text": "Mock Paper 2: 最小案例 最小案例",
+    "metadata": {
+      "reference_id": "ba1b6325-9c92-49a5-993f-3605fa00bc6e"
+    }
+  },
+  {
+    "memory_id": "ecb05346-6bb6-4f92-be60-37470a088169",
+    "task_id": "benchmark-mini-001",
+    "category": "reference",
+    "text": "Mock Paper 3: 最小案例 最小案例",
+    "metadata": {
+      "reference_id": "b46aec04-34fe-46e1-bb48-5cdd9dcad3bf"
+    }
+  },
+  {
+    "memory_id": "19a4f5c4-0b5a-4043-8e4b-77e69833bbb3",
+    "task_id": "benchmark-mini-001",
+    "category": "reference",
+    "text": "Mock Paper 4: 最小案例 最小案例",
+    "metadata": {
+      "reference_id": "da9d1b31-3526-449e-b5d7-60dd78d6adbc"
+    }
+  },
+  {
+    "memory_id": "a3907a29-52c7-423b-8b35-81028594772a",
+    "task_id": "benchmark-mini-001",
+    "category": "reference",
+    "text": "Mock Paper 5: 最小案例 最小案例",
+    "metadata": {
+      "reference_id": "c1b256c4-28ca-4378-8639-94d6c0c1019c"
+    }
+  },
+  {
+    "memory_id": "d3065ed3-e51e-44fa-8417-ebd745394e70",
+    "task_id": "benchmark-mini-001",
+    "category": "reference",
+    "text": "Mock Paper 1: 分析样本。 分析样本。",
+    "metadata": {
+      "reference_id": "e4725ccc-e39e-458e-81b9-2c49d3e4330e"
+    }
+  },
+  {
+    "memory_id": "738240fb-8e80-4524-8ff4-50e0a7120647",
+    "task_id": "benchmark-mini-001",
+    "category": "reference",
+    "text": "Mock Paper 2: 分析样本。 分析样本。",
+    "metadata": {
+      "reference_id": "66420fc1-419f-4278-8545-4072a9a26756"
+    }
+  },
+  {
+    "memory_id": "06293d1b-f412-4e90-bb1f-5dceefdaa58c",
+    "task_id": "benchmark-mini-001",
+    "category": "reference",
+    "text": "Mock Paper 3: 分析样本。 分析样本。",
+    "metadata": {
+      "reference_id": "ed2f17fb-a42e-4a28-ad5b-d2f20c43c88d"
+    }
+  },
+  {
+    "memory_id": "0343b23d-fc1a-49d5-a4a2-5d5dba3becfc",
+    "task_id": "benchmark-mini-001",
+    "category": "reference",
+    "text": "Mock Paper 4: 分析样本。 分析样本。",
+    "metadata": {
+      "reference_id": "70cffb4c-f02f-45b4-bb81-7d0df20e4741"
+    }
+  },
+  {
+    "memory_id": "9c2dfbcd-8317-4a53-b325-362519166cc2",
+    "task_id": "benchmark-mini-001",
+    "category": "reference",
+    "text": "Mock Paper 5: 分析样本。 分析样本。",
+    "metadata": {
+      "reference_id": "68017b57-b9df-45d3-9c64-624d75e0bb8f"
+    }
+  },
+  {
+    "memory_id": "14cd454c-5a66-4c91-b6bd-863e8aecc071",
+    "task_id": "benchmark-mini-001",
+    "category": "route",
+    "text": "Primary Evidence-Driven Route 基于问题类型匹配建模方法，优先保证可验证性、可解释性和论文完成度。",
+    "metadata": {
+      "route_id": "f513f7ff-0d9f-45d9-8de0-1880122449d8",
+      "score": 0.82
+    }
+  },
+  {
+    "memory_id": "f5e36103-d917-4649-bb76-9fee6a5b4f70",
+    "task_id": "benchmark-mini-001",
+    "category": "route",
+    "text": "Conservative Baseline Route 优先使用简单统计与规则化方法，确保在有限时间内交付稳定结果。",
+    "metadata": {
+      "route_id": "4ead377b-e741-4eea-a571-0e1f6289e0b4",
+      "score": 0.65
+    }
+  },
+  {
+    "memory_id": "888a2465-5f20-4c4e-8ebd-27b9d5e22200",
+    "task_id": "benchmark-mini-001",
+    "category": "experiment",
+    "text": "ques1 Mock code execution completed for ques1. ",
+    "metadata": {
+      "experiment_id": "57884601-3e84-47fa-88ea-8ce2ad97c86d"
+    }
+  },
+  {
+    "memory_id": "ddb39b0c-563b-4a7f-a09c-c839506a1966",
+    "task_id": "benchmark-mini-001",
+    "category": "experiment",
+    "text": "eda Mock code execution completed for eda. ",
+    "metadata": {
+      "experiment_id": "6e51094f-a0ff-435b-aff1-2a0fa6a60c19"
+    }
+  },
+  {
+    "memory_id": "9b8d7dc2-4902-4a92-83c4-99ec778b5c29",
+    "task_id": "benchmark-mini-001",
+    "category": "experiment",
+    "text": "sensitivity_analysis Mock code execution completed for sensitivity_analysis. ",
+    "metadata": {
+      "experiment_id": "01d61380-1d53-493a-871a-c4aa1265661f"
+    }
+  },
+  {
+    "memory_id": "b4eeaa22-848b-4153-8a62-2f8016c57529",
+    "task_id": "benchmark-mini-001",
+    "category": "paper_structure",
+    "text": "标题、摘要与关键词 本节围绕“标题、摘要与关键词”展开，当前为最小可用草稿。",
+    "metadata": {
+      "section_key": "firstPage"
+    }
+  },
+  {
+    "memory_id": "665cb105-d255-4214-ab51-c30d02a2702f",
+    "task_id": "benchmark-mini-001",
+    "category": "paper_structure",
+    "text": "问题重述 最小案例",
+    "metadata": {
+      "section_key": "RepeatQues"
+    }
+  },
+  {
+    "memory_id": "b184a10e-9ad6-4036-983a-9c00030e515f",
+    "task_id": "benchmark-mini-001",
+    "category": "paper_structure",
+    "text": "问题分析 本节围绕“问题分析”展开，当前为最小可用草稿。",
+    "metadata": {
+      "section_key": "analysisQues"
+    }
+  },
+  {
+    "memory_id": "64d6b86c-f5b4-44a3-b2b6-aef116be25f0",
+    "task_id": "benchmark-mini-001",
+    "category": "paper_structure",
+    "text": "模型假设 - 题目提供的数据真实可靠，且能代表研究对象的主要特征。\n- 未明确给出的外部冲击因素在建模周期内保持稳定。\n- 数据预处理不会改变总体规律，只用于消除明显异常与缺失。",
+    "metadata": {
+      "section_key": "modelAssumption"
+    }
+  },
+  {
+    "memory_id": "812c293a-a66f-4dbb-86bc-ce117ff6d8c8",
+    "task_id": "benchmark-mini-001",
+    "category": "paper_structure",
+    "text": "符号说明与数据预处理 本节围绕“符号说明与数据预处理”展开，当前为最小可用草稿。",
+    "metadata": {
+      "section_key": "symbol"
+    }
+  },
+  {
+    "memory_id": "d453e279-5035-48ff-a0af-f423b98f708f",
+    "task_id": "benchmark-mini-001",
+    "category": "paper_structure",
+    "text": "描述性统计与EDA Mock code execution completed for eda.",
+    "metadata": {
+      "section_key": "eda"
+    }
+  },
+  {
+    "memory_id": "7c7c51aa-f250-4254-8bbf-d670d4ca2f16",
+    "task_id": "benchmark-mini-001",
+    "category": "paper_structure",
+    "text": "问题1模型的建立与求解 Mock code execution completed for ques1.",
+    "metadata": {
+      "section_key": "ques1"
+    }
+  },
+  {
+    "memory_id": "41339361-e55b-47cc-8a88-57cce6415b1e",
+    "task_id": "benchmark-mini-001",
+    "category": "paper_structure",
+    "text": "敏感性分析 Mock code execution completed for sensitivity_analysis.",
+    "metadata": {
+      "section_key": "sensitivity_analysis"
+    }
+  },
+  {
+    "memory_id": "6efed679-002e-4ae1-a379-7c335d58c632",
+    "task_id": "benchmark-mini-001",
+    "category": "paper_structure",
+    "text": "模型评价 本节围绕“模型评价”展开，当前为最小可用草稿。",
+    "metadata": {
+      "section_key": "judge"
+    }
+  },
+  {
+    "memory_id": "7ad172ee-7110-4bdb-8f93-166602276045",
+    "task_id": "benchmark-mini-001",
+    "category": "reference",
+    "text": "Mock Paper 1: 最小案例 最小案例",
+    "metadata": {
+      "reference_id": "c59d573e-75bb-4a9b-b17b-e0473c34ff77"
+    }
+  },
+  {
+    "memory_id": "51d0e0cf-d7a0-4399-b2b2-6919fa39e1f7",
+    "task_id": "benchmark-mini-001",
+    "category": "reference",
+    "text": "Mock Paper 2: 最小案例 最小案例",
+    "metadata": {
+      "reference_id": "63bf43f3-9b08-4199-b64e-42065bd8fb03"
+    }
+  },
+  {
+    "memory_id": "71318373-1de2-43e9-a65c-dab4fa2caad8",
+    "task_id": "benchmark-mini-001",
+    "category": "reference",
+    "text": "Mock Paper 3: 最小案例 最小案例",
+    "metadata": {
+      "reference_id": "0428659d-b1a5-447c-9be6-9c765933ed3e"
+    }
+  },
+  {
+    "memory_id": "a742c7b7-012d-4326-9bed-5a6f9a3dd535",
+    "task_id": "benchmark-mini-001",
+    "category": "reference",
+    "text": "Mock Paper 4: 最小案例 最小案例",
+    "metadata": {
+      "reference_id": "bdd1a9cb-e948-4139-a755-9bf93f15c354"
+    }
+  },
+  {
+    "memory_id": "a83d606a-4441-4245-b71e-89cabb7f0d8b",
+    "task_id": "benchmark-mini-001",
+    "category": "reference",
+    "text": "Mock Paper 5: 最小案例 最小案例",
+    "metadata": {
+      "reference_id": "cb69b661-2e0b-41ac-8613-0b43c527b9e9"
+    }
+  },
+  {
+    "memory_id": "2a5f62d4-c937-4c24-88a3-1203f6a55d46",
+    "task_id": "benchmark-mini-001",
+    "category": "reference",
+    "text": "Mock Paper 1: 分析样本。 分析样本。",
+    "metadata": {
+      "reference_id": "96764ec3-d74a-4086-9486-6ac2d09b7cdf"
+    }
+  },
+  {
+    "memory_id": "bb0a8850-2c67-4bcc-b779-2db838ece064",
+    "task_id": "benchmark-mini-001",
+    "category": "reference",
+    "text": "Mock Paper 2: 分析样本。 分析样本。",
+    "metadata": {
+      "reference_id": "22f70dbe-58b3-4f35-8b85-c0c47a790f68"
+    }
+  },
+  {
+    "memory_id": "920f808f-3108-464f-944d-27299cc9fd65",
+    "task_id": "benchmark-mini-001",
+    "category": "reference",
+    "text": "Mock Paper 3: 分析样本。 分析样本。",
+    "metadata": {
+      "reference_id": "0f8490f0-7526-421d-a492-6d16d6f96daa"
+    }
+  },
+  {
+    "memory_id": "1363d63d-5d03-40d1-80e7-b508469d2eff",
+    "task_id": "benchmark-mini-001",
+    "category": "reference",
+    "text": "Mock Paper 4: 分析样本。 分析样本。",
+    "metadata": {
+      "reference_id": "4cda07b4-00b9-4491-9220-29f62e8a182d"
+    }
+  },
+  {
+    "memory_id": "340e096b-600c-4df6-bd1c-e9d8227e4a2f",
+    "task_id": "benchmark-mini-001",
+    "category": "reference",
+    "text": "Mock Paper 5: 分析样本。 分析样本。",
+    "metadata": {
+      "reference_id": "35205995-9221-41a8-8294-dedb0f24249a"
+    }
+  },
+  {
+    "memory_id": "a2c66d71-1447-4f36-b64b-7d29097ffde2",
+    "task_id": "benchmark-eval-001",
+    "category": "route",
+    "text": "Primary Evidence-Driven Route 基于问题类型匹配建模方法，优先保证可验证性、可解释性和论文完成度。",
+    "metadata": {
+      "route_id": "4d27b4f6-d294-4c74-8d63-1e3b5cf85ee6",
+      "score": 0.82
+    }
+  },
+  {
+    "memory_id": "21248e00-0725-495f-9a10-bb05bc4644ec",
+    "task_id": "benchmark-eval-001",
+    "category": "route",
+    "text": "Conservative Baseline Route 优先使用简单统计与规则化方法，确保在有限时间内交付稳定结果。",
+    "metadata": {
+      "route_id": "74e7091f-e39b-4b94-8285-7445b2573579",
+      "score": 0.65
+    }
+  },
+  {
+    "memory_id": "26a4fdec-2cd6-4445-90bc-2cd5c81ef433",
+    "task_id": "benchmark-eval-001",
+    "category": "experiment",
+    "text": "ques1 Mock code execution completed for ques1. ",
+    "metadata": {
+      "experiment_id": "7e0343e8-a15d-43a0-b97a-7af288a7c398"
+    }
+  },
+  {
+    "memory_id": "023c1c6f-a3d5-47b0-8f64-226726bdfa27",
+    "task_id": "benchmark-eval-001",
+    "category": "experiment",
+    "text": "ques2 Mock code execution completed for ques2. ",
+    "metadata": {
+      "experiment_id": "138d8d32-0b89-421d-8008-cf2f9421cd47"
+    }
+  },
+  {
+    "memory_id": "5ae41939-d3be-4af3-9116-a3f89a2ce3cf",
+    "task_id": "benchmark-eval-001",
+    "category": "experiment",
+    "text": "eda Mock code execution completed for eda. ",
+    "metadata": {
+      "experiment_id": "bc41c3bc-e2d8-466f-ad11-0cc51ac94ab1"
+    }
+  },
+  {
+    "memory_id": "2cdbee76-c6e9-4eb0-a33d-8c98430d7c29",
+    "task_id": "benchmark-eval-001",
+    "category": "experiment",
+    "text": "sensitivity_analysis Mock code execution completed for sensitivity_analysis. ",
+    "metadata": {
+      "experiment_id": "c6aea2dd-64ce-41c8-bda7-0c70751bfe54"
+    }
+  },
+  {
+    "memory_id": "065b6985-f37e-4c2f-8d75-c3c35ef3b8e9",
+    "task_id": "benchmark-eval-001",
+    "category": "paper_structure",
+    "text": "标题、摘要与关键词 本节围绕“标题、摘要与关键词”展开，当前为最小可用草稿。",
+    "metadata": {
+      "section_key": "firstPage"
+    }
+  },
+  {
+    "memory_id": "bbd19f52-ee16-4cb3-b801-b6bf2d30f23d",
+    "task_id": "benchmark-eval-001",
+    "category": "paper_structure",
+    "text": "问题重述 企业创新能力评价\n背景：某园区需要建立企业创新能力评价体系。",
+    "metadata": {
+      "section_key": "RepeatQues"
+    }
+  },
+  {
+    "memory_id": "a8fdafe9-0f8e-4057-93c7-8a943de58374",
+    "task_id": "benchmark-eval-001",
+    "category": "paper_structure",
+    "text": "问题分析 本节围绕“问题分析”展开，当前为最小可用草稿。",
+    "metadata": {
+      "section_key": "analysisQues"
+    }
+  },
+  {
+    "memory_id": "ac4118f6-81da-4fdb-a109-b70bbc534472",
+    "task_id": "benchmark-eval-001",
+    "category": "paper_structure",
+    "text": "模型假设 - 题目提供的数据真实可靠，且能代表研究对象的主要特征。\n- 未明确给出的外部冲击因素在建模周期内保持稳定。\n- 数据预处理不会改变总体规律，只用于消除明显异常与缺失。",
+    "metadata": {
+      "section_key": "modelAssumption"
+    }
+  },
+  {
+    "memory_id": "018411fa-f88f-490c-8a38-98656e98120b",
+    "task_id": "benchmark-eval-001",
+    "category": "paper_structure",
+    "text": "符号说明与数据预处理 本节围绕“符号说明与数据预处理”展开，当前为最小可用草稿。",
+    "metadata": {
+      "section_key": "symbol"
+    }
+  },
+  {
+    "memory_id": "153e6876-1163-462c-9b28-40e79fddeaef",
+    "task_id": "benchmark-eval-001",
+    "category": "paper_structure",
+    "text": "描述性统计与EDA Mock code execution completed for eda.",
+    "metadata": {
+      "section_key": "eda"
+    }
+  },
+  {
+    "memory_id": "3b220984-b7ca-4f4d-97fe-37e02e52e2e2",
+    "task_id": "benchmark-eval-001",
+    "category": "paper_structure",
+    "text": "问题1模型的建立与求解 Mock code execution completed for ques1.",
+    "metadata": {
+      "section_key": "ques1"
+    }
+  },
+  {
+    "memory_id": "a177d3ac-30e7-457f-828c-4790b1d59b77",
+    "task_id": "benchmark-eval-001",
+    "category": "paper_structure",
+    "text": "问题2模型的建立与求解 Mock code execution completed for ques2.",
+    "metadata": {
+      "section_key": "ques2"
+    }
+  },
+  {
+    "memory_id": "3508cd59-da22-4163-8f56-46e11ab81052",
+    "task_id": "benchmark-eval-001",
+    "category": "paper_structure",
+    "text": "敏感性分析 Mock code execution completed for sensitivity_analysis.",
+    "metadata": {
+      "section_key": "sensitivity_analysis"
+    }
+  },
+  {
+    "memory_id": "9ef1f05b-01d0-4e64-bb92-4e99839ef42c",
+    "task_id": "benchmark-eval-001",
+    "category": "paper_structure",
+    "text": "模型评价 本节围绕“模型评价”展开，当前为最小可用草稿。",
+    "metadata": {
+      "section_key": "judge"
+    }
+  },
+  {
+    "memory_id": "a1b9bbc2-a53b-4573-9bec-298126e0af95",
+    "task_id": "benchmark-eval-001",
+    "category": "reference",
+    "text": "Mock Paper 1: 企业创新能力评价 企业创新能力评价",
+    "metadata": {
+      "reference_id": "586506af-7bd5-4d56-80ac-33ee4ebb7903"
+    }
+  },
+  {
+    "memory_id": "b6240972-5a3d-4a6a-b315-d6801d97cc5e",
+    "task_id": "benchmark-eval-001",
+    "category": "reference",
+    "text": "Mock Paper 2: 企业创新能力评价 企业创新能力评价",
+    "metadata": {
+      "reference_id": "c88fc5bc-22ad-43ea-a9d4-42e7712d527b"
+    }
+  },
+  {
+    "memory_id": "4c5202ee-8559-45f4-86ac-6312694e4f37",
+    "task_id": "benchmark-eval-001",
+    "category": "reference",
+    "text": "Mock Paper 3: 企业创新能力评价 企业创新能力评价",
+    "metadata": {
+      "reference_id": "a4199c58-8d80-434e-8f49-e96eca4160f1"
+    }
+  },
+  {
+    "memory_id": "2d296f98-41a2-4336-b63a-a085fd130b36",
+    "task_id": "benchmark-eval-001",
+    "category": "reference",
+    "text": "Mock Paper 4: 企业创新能力评价 企业创新能力评价",
+    "metadata": {
+      "reference_id": "271a0553-6191-473c-a2b0-3f011acaf5f4"
+    }
+  },
+  {
+    "memory_id": "51b23b47-3b4e-4c54-9179-1555fde43f32",
+    "task_id": "benchmark-eval-001",
+    "category": "reference",
+    "text": "Mock Paper 5: 企业创新能力评价 企业创新能力评价",
+    "metadata": {
+      "reference_id": "3e15d591-deec-494e-9ae1-74c504dc4d12"
+    }
+  },
+  {
+    "memory_id": "4ac50ff9-0cea-4c99-9119-9c305c326be3",
+    "task_id": "benchmark-eval-001",
+    "category": "reference",
+    "text": "Mock Paper 1: 构建指标体系并完成企业排序。 构建指标体系并完成企业排序。",
+    "metadata": {
+      "reference_id": "e7b6029f-bdea-40a6-aefc-55259dcb7aaf"
+    }
+  },
+  {
+    "memory_id": "a2a8eb53-3463-42ca-8862-7c0205cebce4",
+    "task_id": "benchmark-eval-001",
+    "category": "reference",
+    "text": "Mock Paper 2: 构建指标体系并完成企业排序。 构建指标体系并完成企业排序。",
+    "metadata": {
+      "reference_id": "21e4b5cd-7cb8-4f53-9666-8c8743186ce9"
+    }
+  },
+  {
+    "memory_id": "62ca62b5-86b6-46b0-8d97-888a837057fc",
+    "task_id": "benchmark-eval-001",
+    "category": "reference",
+    "text": "Mock Paper 3: 构建指标体系并完成企业排序。 构建指标体系并完成企业排序。",
+    "metadata": {
+      "reference_id": "b5c73475-fff7-4c5d-bfdc-cccd4202c926"
+    }
+  },
+  {
+    "memory_id": "2425f0a4-f613-46f9-b5f6-0faec64feac3",
+    "task_id": "benchmark-eval-001",
+    "category": "reference",
+    "text": "Mock Paper 4: 构建指标体系并完成企业排序。 构建指标体系并完成企业排序。",
+    "metadata": {
+      "reference_id": "c7cf0684-68e8-4f9b-bc1a-33d1f3fe0bf2"
+    }
+  },
+  {
+    "memory_id": "a43724f8-a144-4a29-be5c-805924e084b7",
+    "task_id": "benchmark-eval-001",
+    "category": "reference",
+    "text": "Mock Paper 5: 构建指标体系并完成企业排序。 构建指标体系并完成企业排序。",
+    "metadata": {
+      "reference_id": "14f0832b-850a-4af8-b2f5-5c86484db7ad"
+    }
+  },
+  {
+    "memory_id": "a12ebf74-9b09-448a-9aa1-2ccc8f8ef632",
+    "task_id": "benchmark-eval-001",
+    "category": "reference",
+    "text": "Mock Paper 1: 分析关键指标变化对排序结果的影响。 分析关键指标变化对排序结果的影响。",
+    "metadata": {
+      "reference_id": "08b42324-0b79-4a84-9abe-92405a027345"
+    }
+  },
+  {
+    "memory_id": "cb19e16f-ca19-4a7e-8878-241c504f005a",
+    "task_id": "benchmark-eval-001",
+    "category": "reference",
+    "text": "Mock Paper 2: 分析关键指标变化对排序结果的影响。 分析关键指标变化对排序结果的影响。",
+    "metadata": {
+      "reference_id": "b43ce19c-eb1a-4f6e-92c2-1b4bc0ffaf1d"
+    }
+  },
+  {
+    "memory_id": "77806bb5-a36d-44db-bec7-d3b314b74896",
+    "task_id": "benchmark-eval-001",
+    "category": "reference",
+    "text": "Mock Paper 3: 分析关键指标变化对排序结果的影响。 分析关键指标变化对排序结果的影响。",
+    "metadata": {
+      "reference_id": "1ccac4ac-973b-405d-8748-9dc0e8719940"
+    }
+  },
+  {
+    "memory_id": "6af60e57-5a56-4e7e-88e0-318896d5fc90",
+    "task_id": "benchmark-eval-001",
+    "category": "reference",
+    "text": "Mock Paper 4: 分析关键指标变化对排序结果的影响。 分析关键指标变化对排序结果的影响。",
+    "metadata": {
+      "reference_id": "f47ef8cb-9650-48fe-9723-d1cf60466f91"
+    }
+  },
+  {
+    "memory_id": "ba0b4096-619d-4f6b-996f-249d31e125aa",
+    "task_id": "benchmark-eval-001",
+    "category": "reference",
+    "text": "Mock Paper 5: 分析关键指标变化对排序结果的影响。 分析关键指标变化对排序结果的影响。",
+    "metadata": {
+      "reference_id": "c0ccfcf3-ae48-4766-b61c-5bf9c0a1fe09"
+    }
+  },
+  {
+    "memory_id": "e63c3cd1-8dfb-41f5-b420-16379e9b61ae",
+    "task_id": "benchmark-opt-001",
+    "category": "route",
+    "text": "Primary Evidence-Driven Route 基于问题类型匹配建模方法，优先保证可验证性、可解释性和论文完成度。",
+    "metadata": {
+      "route_id": "6d0bab69-ce4a-4126-b446-1dbc49332d09",
+      "score": 0.82
+    }
+  },
+  {
+    "memory_id": "9dba58b3-5dc7-42e5-91b8-db4913552a41",
+    "task_id": "benchmark-opt-001",
+    "category": "route",
+    "text": "Conservative Baseline Route 优先使用简单统计与规则化方法，确保在有限时间内交付稳定结果。",
+    "metadata": {
+      "route_id": "70bdcf32-4848-4b8c-9dd2-3324f1dc401d",
+      "score": 0.65
+    }
+  },
+  {
+    "memory_id": "50584ce1-f53b-43e6-ac9c-480bc3702c7f",
+    "task_id": "benchmark-opt-001",
+    "category": "experiment",
+    "text": "ques1 Mock code execution completed for ques1. ",
+    "metadata": {
+      "experiment_id": "44cb3b9c-7d66-4d8b-83a1-1286876bf0c7"
+    }
+  },
+  {
+    "memory_id": "d06c48c6-e857-40e2-8412-34e5a69bb738",
+    "task_id": "benchmark-opt-001",
+    "category": "experiment",
+    "text": "ques2 Mock code execution completed for ques2. ",
+    "metadata": {
+      "experiment_id": "1a1ca394-c83a-40b7-a9b1-28654e30e4af"
+    }
+  },
+  {
+    "memory_id": "5452563b-1ab3-4831-bb73-803c50e8a31a",
+    "task_id": "benchmark-opt-001",
+    "category": "experiment",
+    "text": "eda Mock code execution completed for eda. ",
+    "metadata": {
+      "experiment_id": "d7f72cbf-1350-40cd-a12c-a826cba328df"
+    }
+  },
+  {
+    "memory_id": "39c7a9f9-f398-4b84-9958-570f550510ed",
+    "task_id": "benchmark-opt-001",
+    "category": "experiment",
+    "text": "sensitivity_analysis Mock code execution completed for sensitivity_analysis. ",
+    "metadata": {
+      "experiment_id": "d71cf3b0-cc8b-4674-9e7d-540ad8fef79b"
+    }
+  },
+  {
+    "memory_id": "0e8f84bc-e1fc-40a2-85b4-7bd7119bca7a",
+    "task_id": "benchmark-opt-001",
+    "category": "paper_structure",
+    "text": "标题、摘要与关键词 本节围绕“标题、摘要与关键词”展开，当前为最小可用草稿。",
+    "metadata": {
+      "section_key": "firstPage"
+    }
+  },
+  {
+    "memory_id": "06ded232-80c8-4efe-911a-56fc90c45134",
+    "task_id": "benchmark-opt-001",
+    "category": "paper_structure",
+    "text": "问题重述 应急物资调度优化\n背景：多个仓库需要向多个受灾点配送应急物资。",
+    "metadata": {
+      "section_key": "RepeatQues"
+    }
+  },
+  {
+    "memory_id": "a3eedad6-6f18-4c68-a287-c2be2622f737",
+    "task_id": "benchmark-opt-001",
+    "category": "paper_structure",
+    "text": "问题分析 本节围绕“问题分析”展开，当前为最小可用草稿。",
+    "metadata": {
+      "section_key": "analysisQues"
+    }
+  },
+  {
+    "memory_id": "8811a586-3944-4f01-8794-1905a2388d8f",
+    "task_id": "benchmark-opt-001",
+    "category": "paper_structure",
+    "text": "模型假设 - 题目提供的数据真实可靠，且能代表研究对象的主要特征。\n- 未明确给出的外部冲击因素在建模周期内保持稳定。\n- 数据预处理不会改变总体规律，只用于消除明显异常与缺失。",
+    "metadata": {
+      "section_key": "modelAssumption"
+    }
+  },
+  {
+    "memory_id": "99335bed-22e3-47f5-926c-c736d5fe42ff",
+    "task_id": "benchmark-opt-001",
+    "category": "paper_structure",
+    "text": "符号说明与数据预处理 本节围绕“符号说明与数据预处理”展开，当前为最小可用草稿。",
+    "metadata": {
+      "section_key": "symbol"
+    }
+  },
+  {
+    "memory_id": "c9d0c009-2ad4-469c-bc73-f53d826f196a",
+    "task_id": "benchmark-opt-001",
+    "category": "paper_structure",
+    "text": "描述性统计与EDA Mock code execution completed for eda.",
+    "metadata": {
+      "section_key": "eda"
+    }
+  },
+  {
+    "memory_id": "f1940398-79ae-454f-832a-0077a8419c74",
+    "task_id": "benchmark-opt-001",
+    "category": "paper_structure",
+    "text": "问题1模型的建立与求解 Mock code execution completed for ques1.",
+    "metadata": {
+      "section_key": "ques1"
+    }
+  },
+  {
+    "memory_id": "e25528c8-724d-4fd3-8c22-e4fcabbfa7c8",
+    "task_id": "benchmark-opt-001",
+    "category": "paper_structure",
+    "text": "问题2模型的建立与求解 Mock code execution completed for ques2.",
+    "metadata": {
+      "section_key": "ques2"
+    }
+  },
+  {
+    "memory_id": "8f11ca74-f3c6-434b-bf05-d0df205fb37b",
+    "task_id": "benchmark-opt-001",
+    "category": "paper_structure",
+    "text": "敏感性分析 Mock code execution completed for sensitivity_analysis.",
+    "metadata": {
+      "section_key": "sensitivity_analysis"
+    }
+  },
+  {
+    "memory_id": "f20462ba-6595-47b2-9ca2-3b6700918dda",
+    "task_id": "benchmark-opt-001",
+    "category": "paper_structure",
+    "text": "模型评价 本节围绕“模型评价”展开，当前为最小可用草稿。",
+    "metadata": {
+      "section_key": "judge"
+    }
+  },
+  {
+    "memory_id": "59e8a296-9bcd-4903-9b27-c7cf9eeb310b",
+    "task_id": "benchmark-opt-001",
+    "category": "reference",
+    "text": "Mock Paper 1: 应急物资调度优化 应急物资调度优化",
+    "metadata": {
+      "reference_id": "f5b415fc-f5f7-4b86-9012-48145219732d"
+    }
+  },
+  {
+    "memory_id": "3c501fed-7bcc-4690-bb00-8a00f05d25f8",
+    "task_id": "benchmark-opt-001",
+    "category": "reference",
+    "text": "Mock Paper 2: 应急物资调度优化 应急物资调度优化",
+    "metadata": {
+      "reference_id": "e5c4c232-3548-4152-9a85-b85d47e9cd08"
+    }
+  },
+  {
+    "memory_id": "38165667-4b0d-4093-a890-d3b80427ba11",
+    "task_id": "benchmark-opt-001",
+    "category": "reference",
+    "text": "Mock Paper 3: 应急物资调度优化 应急物资调度优化",
+    "metadata": {
+      "reference_id": "6afacef1-1fd4-4af9-bf42-df8cb06b6f40"
+    }
+  },
+  {
+    "memory_id": "23c143cc-6ebe-4c71-b0e9-82987190ec5f",
+    "task_id": "benchmark-opt-001",
+    "category": "reference",
+    "text": "Mock Paper 4: 应急物资调度优化 应急物资调度优化",
+    "metadata": {
+      "reference_id": "51aa06dd-2bdf-4758-879f-d2ba356604ae"
+    }
+  },
+  {
+    "memory_id": "d4efcd8d-4654-43d5-8876-34833770716a",
+    "task_id": "benchmark-opt-001",
+    "category": "reference",
+    "text": "Mock Paper 5: 应急物资调度优化 应急物资调度优化",
+    "metadata": {
+      "reference_id": "d7380078-4876-4978-aa8b-4345c2e9165c"
+    }
+  },
+  {
+    "memory_id": "eb563036-dcd4-46a7-adb1-0a277aa1d9fd",
+    "task_id": "benchmark-opt-001",
+    "category": "reference",
+    "text": "Mock Paper 1: 在运输成本最小的前提下，确定配送方案。 在运输成本最小的前提下，确定配送方案。",
+    "metadata": {
+      "reference_id": "deca5537-122a-4ab3-a2ac-5e969b7628b8"
+    }
+  },
+  {
+    "memory_id": "5bedb72e-bfae-427d-b663-e34db9248a4f",
+    "task_id": "benchmark-opt-001",
+    "category": "reference",
+    "text": "Mock Paper 2: 在运输成本最小的前提下，确定配送方案。 在运输成本最小的前提下，确定配送方案。",
+    "metadata": {
+      "reference_id": "3b87ae3d-a79e-447a-947d-50e21c30c75e"
+    }
+  },
+  {
+    "memory_id": "68c6d04e-d26a-4f8d-99d9-aa63fd83600a",
+    "task_id": "benchmark-opt-001",
+    "category": "reference",
+    "text": "Mock Paper 3: 在运输成本最小的前提下，确定配送方案。 在运输成本最小的前提下，确定配送方案。",
+    "metadata": {
+      "reference_id": "81e5b8d4-7d52-4fd6-a717-8989f09a5e95"
+    }
+  },
+  {
+    "memory_id": "61939fa6-1e5e-4189-9388-02ab63a54863",
+    "task_id": "benchmark-opt-001",
+    "category": "reference",
+    "text": "Mock Paper 4: 在运输成本最小的前提下，确定配送方案。 在运输成本最小的前提下，确定配送方案。",
+    "metadata": {
+      "reference_id": "3434d5cb-e224-411a-aa3b-3cba46ed6dfa"
+    }
+  },
+  {
+    "memory_id": "d6b07792-03cd-4738-b76d-c194fcaf847d",
+    "task_id": "benchmark-opt-001",
+    "category": "reference",
+    "text": "Mock Paper 5: 在运输成本最小的前提下，确定配送方案。 在运输成本最小的前提下，确定配送方案。",
+    "metadata": {
+      "reference_id": "98f0fc95-e857-4bde-8987-d57c1b66dfe5"
+    }
+  },
+  {
+    "memory_id": "9e520065-0f61-4fb9-8a8d-5f27cadf55d3",
+    "task_id": "benchmark-opt-001",
+    "category": "reference",
+    "text": "Mock Paper 1: 考虑道路中断概率后，评估调度方案的稳健性。 考虑道路中断概率后，评估调度方案的稳健性。",
+    "metadata": {
+      "reference_id": "ca4f5a39-592b-405c-a3e8-ae4da15ca507"
+    }
+  },
+  {
+    "memory_id": "932676a9-3e30-4e6a-aeea-2fe83d6ecd0c",
+    "task_id": "benchmark-opt-001",
+    "category": "reference",
+    "text": "Mock Paper 2: 考虑道路中断概率后，评估调度方案的稳健性。 考虑道路中断概率后，评估调度方案的稳健性。",
+    "metadata": {
+      "reference_id": "85d41418-02b8-4c1e-8306-470868c2ec19"
+    }
+  },
+  {
+    "memory_id": "b62e6fff-a819-467a-9717-9c5a46ea4817",
+    "task_id": "benchmark-opt-001",
+    "category": "reference",
+    "text": "Mock Paper 3: 考虑道路中断概率后，评估调度方案的稳健性。 考虑道路中断概率后，评估调度方案的稳健性。",
+    "metadata": {
+      "reference_id": "02711398-d6bb-41c8-920e-0dddf761e016"
+    }
+  },
+  {
+    "memory_id": "d0af319d-f1c4-4891-b999-2235eeada697",
+    "task_id": "benchmark-opt-001",
+    "category": "reference",
+    "text": "Mock Paper 4: 考虑道路中断概率后，评估调度方案的稳健性。 考虑道路中断概率后，评估调度方案的稳健性。",
+    "metadata": {
+      "reference_id": "e1fa2bc9-bedb-4404-8d05-5b1773b95085"
+    }
+  },
+  {
+    "memory_id": "487e068b-0f8a-4551-901a-6412eee2a0c0",
+    "task_id": "benchmark-opt-001",
+    "category": "reference",
+    "text": "Mock Paper 5: 考虑道路中断概率后，评估调度方案的稳健性。 考虑道路中断概率后，评估调度方案的稳健性。",
+    "metadata": {
+      "reference_id": "7054bfe6-0a04-4304-8dee-2ebc37cbec63"
+    }
+  },
+  {
+    "memory_id": "81a2a171-e79d-484e-9fc9-480127a94213",
+    "task_id": "benchmark-parse-route-001",
+    "category": "route",
+    "text": "Primary Evidence-Driven Route 基于问题类型匹配建模方法，优先保证可验证性、可解释性和论文完成度。",
+    "metadata": {
+      "route_id": "e0b4b790-f20d-42ba-a794-36244d26a3b0",
+      "score": 0.82
+    }
+  },
+  {
+    "memory_id": "e7670ba6-2216-4382-a6fc-aab71a4f42cf",
+    "task_id": "benchmark-parse-route-001",
+    "category": "route",
+    "text": "Conservative Baseline Route 优先使用简单统计与规则化方法，确保在有限时间内交付稳定结果。",
+    "metadata": {
+      "route_id": "dbd3eea9-e55a-43af-aa1d-623b0b94ffd0",
+      "score": 0.65
+    }
+  },
+  {
+    "memory_id": "1aeb2d60-dbfe-4452-93e8-c92117c55541",
+    "task_id": "benchmark-parse-route-001",
+    "category": "experiment",
+    "text": "ques1 Mock code execution completed for ques1. ",
+    "metadata": {
+      "experiment_id": "06451446-57a4-4881-b603-f7c7b789fe71"
+    }
+  },
+  {
+    "memory_id": "a356a98c-2550-4a62-b269-eb5862ee9b53",
+    "task_id": "benchmark-parse-route-001",
+    "category": "experiment",
+    "text": "ques2 Mock code execution completed for ques2. ",
+    "metadata": {
+      "experiment_id": "9dbc5796-288e-4e4d-a0e6-485a674e60d1"
+    }
+  },
+  {
+    "memory_id": "4ed7122d-9a32-47c0-bd41-ee04b7f1c175",
+    "task_id": "benchmark-parse-route-001",
+    "category": "experiment",
+    "text": "eda Mock code execution completed for eda. ",
+    "metadata": {
+      "experiment_id": "55eb96cd-0818-4ef0-9b5f-8d2de0364b91"
+    }
+  },
+  {
+    "memory_id": "b8f07b63-e2be-41ec-98a5-f151578930e2",
+    "task_id": "benchmark-parse-route-001",
+    "category": "experiment",
+    "text": "sensitivity_analysis Mock code execution completed for sensitivity_analysis. ",
+    "metadata": {
+      "experiment_id": "ac792fae-53f2-402e-a05e-5e78c6f0c36a"
+    }
+  },
+  {
+    "memory_id": "e6fb2b40-11fa-44e6-b842-cb81052d3f86",
+    "task_id": "benchmark-parse-route-001",
+    "category": "paper_structure",
+    "text": "标题、摘要与关键词 本节围绕“标题、摘要与关键词”展开，当前为最小可用草稿。",
+    "metadata": {
+      "section_key": "firstPage"
+    }
+  },
+  {
+    "memory_id": "66fa4dfe-ad49-44ae-9191-4bdc8241d139",
+    "task_id": "benchmark-parse-route-001",
+    "category": "paper_structure",
+    "text": "问题重述 城市交通拥堵治理问题\n背景：某市希望分析高峰时段拥堵成因并提出治理方案。",
+    "metadata": {
+      "section_key": "RepeatQues"
+    }
+  },
+  {
+    "memory_id": "c332f70e-f7ac-49bd-9d36-700c507653c7",
+    "task_id": "benchmark-parse-route-001",
+    "category": "paper_structure",
+    "text": "问题分析 本节围绕“问题分析”展开，当前为最小可用草稿。",
+    "metadata": {
+      "section_key": "analysisQues"
+    }
+  },
+  {
+    "memory_id": "e2072fe9-b1f5-4d09-a4bb-55b7fe1c8291",
+    "task_id": "benchmark-parse-route-001",
+    "category": "paper_structure",
+    "text": "模型假设 - 题目提供的数据真实可靠，且能代表研究对象的主要特征。\n- 未明确给出的外部冲击因素在建模周期内保持稳定。\n- 数据预处理不会改变总体规律，只用于消除明显异常与缺失。",
+    "metadata": {
+      "section_key": "modelAssumption"
+    }
+  },
+  {
+    "memory_id": "4de278db-85ae-4593-a589-3c4a811e9934",
+    "task_id": "benchmark-parse-route-001",
+    "category": "paper_structure",
+    "text": "符号说明与数据预处理 本节围绕“符号说明与数据预处理”展开，当前为最小可用草稿。",
+    "metadata": {
+      "section_key": "symbol"
+    }
+  },
+  {
+    "memory_id": "987cd06c-7dad-40ba-968e-beb93bbd97c1",
+    "task_id": "benchmark-parse-route-001",
+    "category": "paper_structure",
+    "text": "描述性统计与EDA Mock code execution completed for eda.",
+    "metadata": {
+      "section_key": "eda"
+    }
+  },
+  {
+    "memory_id": "5ad16478-0380-4684-b66a-d6b5d74cf242",
+    "task_id": "benchmark-parse-route-001",
+    "category": "paper_structure",
+    "text": "问题1模型的建立与求解 Mock code execution completed for ques1.",
+    "metadata": {
+      "section_key": "ques1"
+    }
+  },
+  {
+    "memory_id": "c507b861-944b-4eed-8ede-b2022b9c346a",
+    "task_id": "benchmark-parse-route-001",
+    "category": "paper_structure",
+    "text": "问题2模型的建立与求解 Mock code execution completed for ques2.",
+    "metadata": {
+      "section_key": "ques2"
+    }
+  },
+  {
+    "memory_id": "e4875190-8dcf-4eb4-ad31-7920b8f2e902",
+    "task_id": "benchmark-parse-route-001",
+    "category": "paper_structure",
+    "text": "敏感性分析 Mock code execution completed for sensitivity_analysis.",
+    "metadata": {
+      "section_key": "sensitivity_analysis"
+    }
+  },
+  {
+    "memory_id": "1d4350ea-7b71-4c71-a4ed-7bf5c3463a71",
+    "task_id": "benchmark-parse-route-001",
+    "category": "paper_structure",
+    "text": "模型评价 本节围绕“模型评价”展开，当前为最小可用草稿。",
+    "metadata": {
+      "section_key": "judge"
+    }
+  },
+  {
+    "memory_id": "606acc86-dc74-4f0d-9b20-f6803263327a",
+    "task_id": "benchmark-parse-route-001",
+    "category": "reference",
+    "text": "Mock Paper 1: 城市交通拥堵治理问题 城市交通拥堵治理问题",
+    "metadata": {
+      "reference_id": "c4d456f5-7620-4f1c-9fa3-fa85e9ef1c8c"
+    }
+  },
+  {
+    "memory_id": "52fcca50-02bd-4dba-910c-bc7c7722ddeb",
+    "task_id": "benchmark-parse-route-001",
+    "category": "reference",
+    "text": "Mock Paper 2: 城市交通拥堵治理问题 城市交通拥堵治理问题",
+    "metadata": {
+      "reference_id": "97cf6107-f641-45e8-b2ac-27d8c6109446"
+    }
+  },
+  {
+    "memory_id": "6621cde2-b4e0-4226-ae39-e6263cb913a9",
+    "task_id": "benchmark-parse-route-001",
+    "category": "reference",
+    "text": "Mock Paper 3: 城市交通拥堵治理问题 城市交通拥堵治理问题",
+    "metadata": {
+      "reference_id": "cc1e71a5-8c05-4863-a602-daa7f18112c3"
+    }
+  },
+  {
+    "memory_id": "bc9085b3-d76f-44c7-9ef0-00793e57c26b",
+    "task_id": "benchmark-parse-route-001",
+    "category": "reference",
+    "text": "Mock Paper 4: 城市交通拥堵治理问题 城市交通拥堵治理问题",
+    "metadata": {
+      "reference_id": "48ce4a5c-cc1f-4873-b891-be67cad89fb3"
+    }
+  },
+  {
+    "memory_id": "89468be6-9182-4ff3-b0a2-332936b68c98",
+    "task_id": "benchmark-parse-route-001",
+    "category": "reference",
+    "text": "Mock Paper 5: 城市交通拥堵治理问题 城市交通拥堵治理问题",
+    "metadata": {
+      "reference_id": "b7bb60fb-2ba6-4b28-a992-2fbe9c38cc78"
+    }
+  },
+  {
+    "memory_id": "62dcd7bc-2434-40fe-b682-0fe772881e9d",
+    "task_id": "benchmark-parse-route-001",
+    "category": "reference",
+    "text": "Mock Paper 1: 根据历史流量数据分析拥堵的主要影响因素。 根据历史流量数据分析拥堵的主要影响因素。",
+    "metadata": {
+      "reference_id": "2083065a-e9b5-4ff7-8ede-50d70ff16c4d"
+    }
+  },
+  {
+    "memory_id": "3e4dfb91-a600-41e9-b615-7231a6a0d183",
+    "task_id": "benchmark-parse-route-001",
+    "category": "reference",
+    "text": "Mock Paper 2: 根据历史流量数据分析拥堵的主要影响因素。 根据历史流量数据分析拥堵的主要影响因素。",
+    "metadata": {
+      "reference_id": "55765491-1dc2-4808-97cb-5ce7aa76a89a"
+    }
+  },
+  {
+    "memory_id": "a48639dd-f734-42aa-9c26-9b3f15576122",
+    "task_id": "benchmark-parse-route-001",
+    "category": "reference",
+    "text": "Mock Paper 3: 根据历史流量数据分析拥堵的主要影响因素。 根据历史流量数据分析拥堵的主要影响因素。",
+    "metadata": {
+      "reference_id": "a89b5fc4-61e1-4405-bce3-54d60b061d8e"
+    }
+  },
+  {
+    "memory_id": "8abf0a41-222a-46d3-b0b6-a8e7935da437",
+    "task_id": "benchmark-parse-route-001",
+    "category": "reference",
+    "text": "Mock Paper 4: 根据历史流量数据分析拥堵的主要影响因素。 根据历史流量数据分析拥堵的主要影响因素。",
+    "metadata": {
+      "reference_id": "27a2df61-7a27-48bb-a57c-fcf00812709a"
+    }
+  },
+  {
+    "memory_id": "9fbd6f03-5f4c-42eb-909d-acf38528984a",
+    "task_id": "benchmark-parse-route-001",
+    "category": "reference",
+    "text": "Mock Paper 5: 根据历史流量数据分析拥堵的主要影响因素。 根据历史流量数据分析拥堵的主要影响因素。",
+    "metadata": {
+      "reference_id": "c18ff29a-a977-4c5b-97e0-6b5a97e3e187"
+    }
+  },
+  {
+    "memory_id": "1b3688f1-f6a4-44ca-92a2-4a9a8b2e85b3",
+    "task_id": "benchmark-parse-route-001",
+    "category": "reference",
+    "text": "Mock Paper 1: 设计一个能够预测未来一周高峰拥堵指数的模型。 设计一个能够预测未来一周高峰拥堵指数的模型。",
+    "metadata": {
+      "reference_id": "adeabfa9-bb39-4aeb-9271-0c5edae9d5e7"
+    }
+  },
+  {
+    "memory_id": "3a28eb2a-6958-458a-8fb7-43af03f1300b",
+    "task_id": "benchmark-parse-route-001",
+    "category": "reference",
+    "text": "Mock Paper 2: 设计一个能够预测未来一周高峰拥堵指数的模型。 设计一个能够预测未来一周高峰拥堵指数的模型。",
+    "metadata": {
+      "reference_id": "73355b1b-e652-42dd-b073-17002ac22baa"
+    }
+  },
+  {
+    "memory_id": "232ea65c-6975-4fc6-b524-73459d646dde",
+    "task_id": "benchmark-parse-route-001",
+    "category": "reference",
+    "text": "Mock Paper 3: 设计一个能够预测未来一周高峰拥堵指数的模型。 设计一个能够预测未来一周高峰拥堵指数的模型。",
+    "metadata": {
+      "reference_id": "66cda2cf-fb37-4c13-b32a-e2d6c68cede0"
+    }
+  },
+  {
+    "memory_id": "0bd41fd1-ea00-465f-b7a7-b4e46e25e192",
+    "task_id": "benchmark-parse-route-001",
+    "category": "reference",
+    "text": "Mock Paper 4: 设计一个能够预测未来一周高峰拥堵指数的模型。 设计一个能够预测未来一周高峰拥堵指数的模型。",
+    "metadata": {
+      "reference_id": "2dd33bc2-d78b-4b77-bebc-52e6d264ff30"
+    }
+  },
+  {
+    "memory_id": "8bc8e3c2-892e-4d71-817d-26c59b1c3d11",
+    "task_id": "benchmark-parse-route-001",
+    "category": "reference",
+    "text": "Mock Paper 5: 设计一个能够预测未来一周高峰拥堵指数的模型。 设计一个能够预测未来一周高峰拥堵指数的模型。",
+    "metadata": {
+      "reference_id": "713d9ea9-a9ca-4920-9135-acee6b004724"
+    }
+  },
+  {
+    "memory_id": "64b29702-7e4b-4850-adfd-a2b958f03aae",
+    "task_id": "benchmark-mini-001",
+    "category": "route",
+    "text": "Primary Evidence-Driven Route 基于问题类型匹配建模方法，优先保证可验证性、可解释性和论文完成度。",
+    "metadata": {
+      "route_id": "91af8a19-2a03-43b8-a60d-e74be012a9d1",
+      "score": 0.82
+    }
+  },
+  {
+    "memory_id": "0d9c925b-669c-47b1-9147-6af8fd2bb506",
+    "task_id": "benchmark-mini-001",
+    "category": "route",
+    "text": "Conservative Baseline Route 优先使用简单统计与规则化方法，确保在有限时间内交付稳定结果。",
+    "metadata": {
+      "route_id": "99a5703c-6650-4005-ab85-447fc96b13d8",
+      "score": 0.65
+    }
+  },
+  {
+    "memory_id": "dad58efe-f6bf-4144-b312-aeac3f3fcf34",
+    "task_id": "benchmark-mini-001",
+    "category": "experiment",
+    "text": "ques1 Mock code execution completed for ques1. ",
+    "metadata": {
+      "experiment_id": "31d6bdc2-7aa0-4fc1-8b74-0a71515dd2fb"
+    }
+  },
+  {
+    "memory_id": "6ff8eb00-f72c-493b-a4e3-5869cbfdb448",
+    "task_id": "benchmark-mini-001",
+    "category": "experiment",
+    "text": "eda Mock code execution completed for eda. ",
+    "metadata": {
+      "experiment_id": "ffde48d9-4527-4f76-abb3-5b95ce38ebe1"
+    }
+  },
+  {
+    "memory_id": "d1482227-6db1-4ba7-b964-b6b28a70d36d",
+    "task_id": "benchmark-mini-001",
+    "category": "experiment",
+    "text": "sensitivity_analysis Mock code execution completed for sensitivity_analysis. ",
+    "metadata": {
+      "experiment_id": "92e6e70e-c474-4fdb-a271-e8950c1eb917"
+    }
+  },
+  {
+    "memory_id": "f8571c94-9ec0-4c7e-a238-7ce1a2ef0be8",
+    "task_id": "benchmark-mini-001",
+    "category": "paper_structure",
+    "text": "标题、摘要与关键词 本节围绕“标题、摘要与关键词”展开，当前为最小可用草稿。",
+    "metadata": {
+      "section_key": "firstPage"
+    }
+  },
+  {
+    "memory_id": "8f98cbb2-637b-45bd-9e99-3c3119429d72",
+    "task_id": "benchmark-mini-001",
+    "category": "paper_structure",
+    "text": "问题重述 最小案例",
+    "metadata": {
+      "section_key": "RepeatQues"
+    }
+  },
+  {
+    "memory_id": "c53eecd5-9314-4758-8155-8a2b9d55a2b3",
+    "task_id": "benchmark-mini-001",
+    "category": "paper_structure",
+    "text": "问题分析 本节围绕“问题分析”展开，当前为最小可用草稿。",
+    "metadata": {
+      "section_key": "analysisQues"
+    }
+  },
+  {
+    "memory_id": "a406acd2-d525-4a73-b032-7018398ec4d0",
+    "task_id": "benchmark-mini-001",
+    "category": "paper_structure",
+    "text": "模型假设 - 题目提供的数据真实可靠，且能代表研究对象的主要特征。\n- 未明确给出的外部冲击因素在建模周期内保持稳定。\n- 数据预处理不会改变总体规律，只用于消除明显异常与缺失。",
+    "metadata": {
+      "section_key": "modelAssumption"
+    }
+  },
+  {
+    "memory_id": "be300505-6d53-4575-9f18-3f4a4c2e91f1",
+    "task_id": "benchmark-mini-001",
+    "category": "paper_structure",
+    "text": "符号说明与数据预处理 本节围绕“符号说明与数据预处理”展开，当前为最小可用草稿。",
+    "metadata": {
+      "section_key": "symbol"
+    }
+  },
+  {
+    "memory_id": "ec8a4bbd-6bbe-4794-a69f-a91bcdb00d5c",
+    "task_id": "benchmark-mini-001",
+    "category": "paper_structure",
+    "text": "描述性统计与EDA Mock code execution completed for eda.",
+    "metadata": {
+      "section_key": "eda"
+    }
+  },
+  {
+    "memory_id": "6493ea16-1200-4eda-a131-d0f166f48cf4",
+    "task_id": "benchmark-mini-001",
+    "category": "paper_structure",
+    "text": "问题1模型的建立与求解 Mock code execution completed for ques1.",
+    "metadata": {
+      "section_key": "ques1"
+    }
+  },
+  {
+    "memory_id": "6f7f76b7-4695-4757-b7a0-4bb16af7ed1b",
+    "task_id": "benchmark-mini-001",
+    "category": "paper_structure",
+    "text": "敏感性分析 Mock code execution completed for sensitivity_analysis.",
+    "metadata": {
+      "section_key": "sensitivity_analysis"
+    }
+  },
+  {
+    "memory_id": "080c6362-138f-4f0a-afa2-21818c0623fa",
+    "task_id": "benchmark-mini-001",
+    "category": "paper_structure",
+    "text": "模型评价 本节围绕“模型评价”展开，当前为最小可用草稿。",
+    "metadata": {
+      "section_key": "judge"
+    }
+  },
+  {
+    "memory_id": "2d9e7de3-2b91-4219-9abe-5d1e06a234c4",
+    "task_id": "benchmark-mini-001",
+    "category": "reference",
+    "text": "Mock Paper 1: 最小案例 最小案例",
+    "metadata": {
+      "reference_id": "f9b140f8-c2da-46f5-a627-2ac7a841a48b"
+    }
+  },
+  {
+    "memory_id": "c3118b9b-feb3-4e9d-97a0-8f57f1d1d07e",
+    "task_id": "benchmark-mini-001",
+    "category": "reference",
+    "text": "Mock Paper 2: 最小案例 最小案例",
+    "metadata": {
+      "reference_id": "ecd0dbf5-dace-4a8c-a313-6fcfe3958c03"
+    }
+  },
+  {
+    "memory_id": "d5f5328f-ffc2-4b3b-9a8e-7d6c0a123772",
+    "task_id": "benchmark-mini-001",
+    "category": "reference",
+    "text": "Mock Paper 3: 最小案例 最小案例",
+    "metadata": {
+      "reference_id": "f7520a9c-2d79-45bc-8e29-39670eac7654"
+    }
+  },
+  {
+    "memory_id": "8309b5f0-b71d-48be-8685-f2022ecd4465",
+    "task_id": "benchmark-mini-001",
+    "category": "reference",
+    "text": "Mock Paper 4: 最小案例 最小案例",
+    "metadata": {
+      "reference_id": "e0dd6ce4-d01c-4b66-a9d8-7cf4c84cc3fc"
+    }
+  },
+  {
+    "memory_id": "58b40a32-717b-4803-80d7-726fd914abc0",
+    "task_id": "benchmark-mini-001",
+    "category": "reference",
+    "text": "Mock Paper 5: 最小案例 最小案例",
+    "metadata": {
+      "reference_id": "0b90a374-1913-414c-86f1-82a95a4bb19f"
+    }
+  },
+  {
+    "memory_id": "ada881a8-2764-4db3-82d8-eb5e88e09a4a",
+    "task_id": "benchmark-mini-001",
+    "category": "reference",
+    "text": "Mock Paper 1: 分析样本。 分析样本。",
+    "metadata": {
+      "reference_id": "6c99795a-8c27-47c0-b76f-a9cedbcc11cc"
+    }
+  },
+  {
+    "memory_id": "06542b53-724a-4a61-9924-cd6f66e082aa",
+    "task_id": "benchmark-mini-001",
+    "category": "reference",
+    "text": "Mock Paper 2: 分析样本。 分析样本。",
+    "metadata": {
+      "reference_id": "86696a43-665f-464d-a87f-25bd2fe540d0"
+    }
+  },
+  {
+    "memory_id": "ebbadcfe-34ed-49f8-b982-55ed630fefef",
+    "task_id": "benchmark-mini-001",
+    "category": "reference",
+    "text": "Mock Paper 3: 分析样本。 分析样本。",
+    "metadata": {
+      "reference_id": "936eae64-8ab1-473d-b75a-3ff7e7a24e88"
+    }
+  },
+  {
+    "memory_id": "2b77b093-328c-4d31-b6ec-a937e57014c7",
+    "task_id": "benchmark-mini-001",
+    "category": "reference",
+    "text": "Mock Paper 4: 分析样本。 分析样本。",
+    "metadata": {
+      "reference_id": "fa068ac9-6f99-4ffe-ac18-8c11739cc5fc"
+    }
+  },
+  {
+    "memory_id": "c8337af8-ee4b-4561-a18e-3cfab7da773e",
+    "task_id": "benchmark-mini-001",
+    "category": "reference",
+    "text": "Mock Paper 5: 分析样本。 分析样本。",
+    "metadata": {
+      "reference_id": "170f2afb-764d-40dc-9ab4-3805f12e794c"
+    }
+  },
+  {
+    "memory_id": "23d395ce-2e0d-4ec9-9bc1-1155b2bd71d2",
+    "task_id": "benchmark-eval-001",
+    "category": "route",
+    "text": "Primary Evidence-Driven Route 基于问题类型匹配建模方法，优先保证可验证性、可解释性和论文完成度。",
+    "metadata": {
+      "route_id": "1d9856c7-b259-44ec-9879-6386e52d9874",
+      "score": 0.82
+    }
+  },
+  {
+    "memory_id": "b0432786-e2f3-423c-afdf-faa7231fc7d2",
+    "task_id": "benchmark-eval-001",
+    "category": "route",
+    "text": "Conservative Baseline Route 优先使用简单统计与规则化方法，确保在有限时间内交付稳定结果。",
+    "metadata": {
+      "route_id": "a1a22059-c09d-42f3-8439-11b07d5abd49",
+      "score": 0.65
+    }
+  },
+  {
+    "memory_id": "9f9edc43-41c0-4896-abbd-73828cfd0e23",
+    "task_id": "benchmark-eval-001",
+    "category": "experiment",
+    "text": "ques1 Mock code execution completed for ques1. ",
+    "metadata": {
+      "experiment_id": "f52ecdbb-0597-4694-8b7e-d7705e71da77"
+    }
+  },
+  {
+    "memory_id": "33bc684a-7ae8-4f78-abf9-deb94bb10722",
+    "task_id": "benchmark-eval-001",
+    "category": "experiment",
+    "text": "ques2 Mock code execution completed for ques2. ",
+    "metadata": {
+      "experiment_id": "051d693a-ad32-407d-b734-ea8c74f092dc"
+    }
+  },
+  {
+    "memory_id": "960474b0-7efb-46ff-9abd-2e917b9effb0",
+    "task_id": "benchmark-eval-001",
+    "category": "experiment",
+    "text": "eda Mock code execution completed for eda. ",
+    "metadata": {
+      "experiment_id": "94c49d70-a502-4f8b-9693-fbdf3fe7638a"
+    }
+  },
+  {
+    "memory_id": "b8e3d0c9-382f-412b-89d4-cc2ff7588aeb",
+    "task_id": "benchmark-eval-001",
+    "category": "experiment",
+    "text": "sensitivity_analysis Mock code execution completed for sensitivity_analysis. ",
+    "metadata": {
+      "experiment_id": "a5958f48-e779-4edf-b622-4459c206c8a4"
+    }
+  },
+  {
+    "memory_id": "6b743fae-de20-41c5-8594-afa94a5d3b6c",
+    "task_id": "benchmark-eval-001",
+    "category": "paper_structure",
+    "text": "标题、摘要与关键词 本节围绕“标题、摘要与关键词”展开，当前为最小可用草稿。",
+    "metadata": {
+      "section_key": "firstPage"
+    }
+  },
+  {
+    "memory_id": "f41c66d9-1eeb-4d3b-bcf8-79dacfb6a935",
+    "task_id": "benchmark-eval-001",
+    "category": "paper_structure",
+    "text": "问题重述 企业创新能力评价\n背景：某园区需要建立企业创新能力评价体系。",
+    "metadata": {
+      "section_key": "RepeatQues"
+    }
+  },
+  {
+    "memory_id": "6098cf23-bfa5-4c14-b142-e6d870a23b66",
+    "task_id": "benchmark-eval-001",
+    "category": "paper_structure",
+    "text": "问题分析 本节围绕“问题分析”展开，当前为最小可用草稿。",
+    "metadata": {
+      "section_key": "analysisQues"
+    }
+  },
+  {
+    "memory_id": "f0f48661-3db9-4076-aa5c-d3a76da91307",
+    "task_id": "benchmark-eval-001",
+    "category": "paper_structure",
+    "text": "模型假设 - 题目提供的数据真实可靠，且能代表研究对象的主要特征。\n- 未明确给出的外部冲击因素在建模周期内保持稳定。\n- 数据预处理不会改变总体规律，只用于消除明显异常与缺失。",
+    "metadata": {
+      "section_key": "modelAssumption"
+    }
+  },
+  {
+    "memory_id": "dca622e5-a3fa-4132-9bf8-d1631dab86ed",
+    "task_id": "benchmark-eval-001",
+    "category": "paper_structure",
+    "text": "符号说明与数据预处理 本节围绕“符号说明与数据预处理”展开，当前为最小可用草稿。",
+    "metadata": {
+      "section_key": "symbol"
+    }
+  },
+  {
+    "memory_id": "4f957ec2-4310-466f-be1c-1f301e04fb1f",
+    "task_id": "benchmark-eval-001",
+    "category": "paper_structure",
+    "text": "描述性统计与EDA Mock code execution completed for eda.",
+    "metadata": {
+      "section_key": "eda"
+    }
+  },
+  {
+    "memory_id": "8aca8be6-eeae-453a-8dff-1a92f46f8dab",
+    "task_id": "benchmark-eval-001",
+    "category": "paper_structure",
+    "text": "问题1模型的建立与求解 Mock code execution completed for ques1.",
+    "metadata": {
+      "section_key": "ques1"
+    }
+  },
+  {
+    "memory_id": "639700f6-be96-4ea2-a3c9-09f38349da00",
+    "task_id": "benchmark-eval-001",
+    "category": "paper_structure",
+    "text": "问题2模型的建立与求解 Mock code execution completed for ques2.",
+    "metadata": {
+      "section_key": "ques2"
+    }
+  },
+  {
+    "memory_id": "ffb1e079-ece2-45cf-b864-542eb4238156",
+    "task_id": "benchmark-eval-001",
+    "category": "paper_structure",
+    "text": "敏感性分析 Mock code execution completed for sensitivity_analysis.",
+    "metadata": {
+      "section_key": "sensitivity_analysis"
+    }
+  },
+  {
+    "memory_id": "b63b2923-4aac-4610-9171-a297bbcddb50",
+    "task_id": "benchmark-eval-001",
+    "category": "paper_structure",
+    "text": "模型评价 本节围绕“模型评价”展开，当前为最小可用草稿。",
+    "metadata": {
+      "section_key": "judge"
+    }
+  },
+  {
+    "memory_id": "1972dc2c-8162-4905-a009-ff99861e01cd",
+    "task_id": "benchmark-eval-001",
+    "category": "reference",
+    "text": "Mock Paper 1: 企业创新能力评价 企业创新能力评价",
+    "metadata": {
+      "reference_id": "8bb62a0b-f118-4d71-b49f-dba05006c350"
+    }
+  },
+  {
+    "memory_id": "441cc141-184f-4a65-ae05-b206e75d020e",
+    "task_id": "benchmark-eval-001",
+    "category": "reference",
+    "text": "Mock Paper 2: 企业创新能力评价 企业创新能力评价",
+    "metadata": {
+      "reference_id": "dd3768cf-21e7-49cf-921f-69de1510f4ba"
+    }
+  },
+  {
+    "memory_id": "dd0d3a85-ee90-492a-a32e-aececbb5881a",
+    "task_id": "benchmark-eval-001",
+    "category": "reference",
+    "text": "Mock Paper 3: 企业创新能力评价 企业创新能力评价",
+    "metadata": {
+      "reference_id": "e954b1a6-c28e-42cf-9f46-8121456dc0d6"
+    }
+  },
+  {
+    "memory_id": "c5ce2c3a-2ad3-4d01-8b2f-960c8a5a714f",
+    "task_id": "benchmark-eval-001",
+    "category": "reference",
+    "text": "Mock Paper 4: 企业创新能力评价 企业创新能力评价",
+    "metadata": {
+      "reference_id": "dbd63f95-109b-43f9-8ab1-55ec4d9242b0"
+    }
+  },
+  {
+    "memory_id": "bb84d09a-8558-4364-86a2-a47eb77c2b1e",
+    "task_id": "benchmark-eval-001",
+    "category": "reference",
+    "text": "Mock Paper 5: 企业创新能力评价 企业创新能力评价",
+    "metadata": {
+      "reference_id": "f3ce1b6b-fc79-4527-ae0c-ecfcfa1f2c54"
+    }
+  },
+  {
+    "memory_id": "689f4899-e96b-4e43-9991-08ad2b2ca8b8",
+    "task_id": "benchmark-eval-001",
+    "category": "reference",
+    "text": "Mock Paper 1: 构建指标体系并完成企业排序。 构建指标体系并完成企业排序。",
+    "metadata": {
+      "reference_id": "eadbe25b-ebc0-4e69-b7b4-c7150a0549f9"
+    }
+  },
+  {
+    "memory_id": "71690f0e-b081-4378-accb-1ddf1280b656",
+    "task_id": "benchmark-eval-001",
+    "category": "reference",
+    "text": "Mock Paper 2: 构建指标体系并完成企业排序。 构建指标体系并完成企业排序。",
+    "metadata": {
+      "reference_id": "9e9134e1-1005-4ce3-93a5-78f968368e3c"
+    }
+  },
+  {
+    "memory_id": "48478b55-6b24-4bad-8b82-ed367e25904e",
+    "task_id": "benchmark-eval-001",
+    "category": "reference",
+    "text": "Mock Paper 3: 构建指标体系并完成企业排序。 构建指标体系并完成企业排序。",
+    "metadata": {
+      "reference_id": "b1c48636-398d-48c6-b61d-769352ad2d50"
+    }
+  },
+  {
+    "memory_id": "f22b5267-3ba7-47bc-8243-1234d47d983d",
+    "task_id": "benchmark-eval-001",
+    "category": "reference",
+    "text": "Mock Paper 4: 构建指标体系并完成企业排序。 构建指标体系并完成企业排序。",
+    "metadata": {
+      "reference_id": "333bb14f-159a-4032-888a-8bf0082be4b2"
+    }
+  },
+  {
+    "memory_id": "dc0e790e-7115-4855-8010-46b37eb9dc11",
+    "task_id": "benchmark-eval-001",
+    "category": "reference",
+    "text": "Mock Paper 5: 构建指标体系并完成企业排序。 构建指标体系并完成企业排序。",
+    "metadata": {
+      "reference_id": "bebdad0a-8dfb-4f91-abfe-ec19759ad8ac"
+    }
+  },
+  {
+    "memory_id": "361afc2e-b43c-452a-91a8-d3340b92f390",
+    "task_id": "benchmark-eval-001",
+    "category": "reference",
+    "text": "Mock Paper 1: 分析关键指标变化对排序结果的影响。 分析关键指标变化对排序结果的影响。",
+    "metadata": {
+      "reference_id": "291e3c1d-d504-4c87-b2d5-92c3873b300f"
+    }
+  },
+  {
+    "memory_id": "2adfb03b-fe4c-41ad-b841-812711e543b3",
+    "task_id": "benchmark-eval-001",
+    "category": "reference",
+    "text": "Mock Paper 2: 分析关键指标变化对排序结果的影响。 分析关键指标变化对排序结果的影响。",
+    "metadata": {
+      "reference_id": "2ba543cf-c56b-4bef-98cb-21777d49e4c0"
+    }
+  },
+  {
+    "memory_id": "0b2ac865-9caf-48c7-aa0b-f76f8ae6096e",
+    "task_id": "benchmark-eval-001",
+    "category": "reference",
+    "text": "Mock Paper 3: 分析关键指标变化对排序结果的影响。 分析关键指标变化对排序结果的影响。",
+    "metadata": {
+      "reference_id": "4407cac7-93b8-4bd0-93cc-abdb80617783"
+    }
+  },
+  {
+    "memory_id": "969e8f3d-8c89-426a-8a48-b4a9dc881eb4",
+    "task_id": "benchmark-eval-001",
+    "category": "reference",
+    "text": "Mock Paper 4: 分析关键指标变化对排序结果的影响。 分析关键指标变化对排序结果的影响。",
+    "metadata": {
+      "reference_id": "b1723740-519d-4099-9345-e7b22ae076ff"
+    }
+  },
+  {
+    "memory_id": "d8374df6-4ef4-4201-b0fe-03fc2d9b7509",
+    "task_id": "benchmark-eval-001",
+    "category": "reference",
+    "text": "Mock Paper 5: 分析关键指标变化对排序结果的影响。 分析关键指标变化对排序结果的影响。",
+    "metadata": {
+      "reference_id": "9c2e3176-1981-4af8-8a10-baa39ffac636"
+    }
+  },
+  {
+    "memory_id": "9591579e-742e-47e5-a33d-2012d983809e",
+    "task_id": "benchmark-opt-001",
+    "category": "route",
+    "text": "Primary Evidence-Driven Route 基于问题类型匹配建模方法，优先保证可验证性、可解释性和论文完成度。",
+    "metadata": {
+      "route_id": "16ece4e6-4d09-488b-aec3-c4efe0161989",
+      "score": 0.82
+    }
+  },
+  {
+    "memory_id": "deb91283-3c7a-4c77-9295-0d6859438bac",
+    "task_id": "benchmark-opt-001",
+    "category": "route",
+    "text": "Conservative Baseline Route 优先使用简单统计与规则化方法，确保在有限时间内交付稳定结果。",
+    "metadata": {
+      "route_id": "f615a5c5-69b6-4b5f-addc-690e4500fc49",
+      "score": 0.65
+    }
+  },
+  {
+    "memory_id": "907bf4d9-5f4c-4792-8606-4c81c38a678d",
+    "task_id": "benchmark-opt-001",
+    "category": "experiment",
+    "text": "ques1 Mock code execution completed for ques1. ",
+    "metadata": {
+      "experiment_id": "2339bc72-d35e-458f-8cf0-bb6d5ad98ef1"
+    }
+  },
+  {
+    "memory_id": "c5862a5a-8b9f-443a-b155-8c0e5c920d19",
+    "task_id": "benchmark-opt-001",
+    "category": "experiment",
+    "text": "ques2 Mock code execution completed for ques2. ",
+    "metadata": {
+      "experiment_id": "086d5a30-9d64-422d-b13f-6e271ae3825c"
+    }
+  },
+  {
+    "memory_id": "944ccbde-eac5-4ea8-9c6f-ef8919fca29b",
+    "task_id": "benchmark-opt-001",
+    "category": "experiment",
+    "text": "eda Mock code execution completed for eda. ",
+    "metadata": {
+      "experiment_id": "934e2269-650d-4ef2-8c71-5add5d8a8903"
+    }
+  },
+  {
+    "memory_id": "1528cfd3-f89b-4086-b0f7-10678c357e10",
+    "task_id": "benchmark-opt-001",
+    "category": "experiment",
+    "text": "sensitivity_analysis Mock code execution completed for sensitivity_analysis. ",
+    "metadata": {
+      "experiment_id": "cd7f344c-d677-4e0d-bf92-bbc56ee35178"
+    }
+  },
+  {
+    "memory_id": "8e870eb4-b808-4cf1-893a-824d2b647b9b",
+    "task_id": "benchmark-opt-001",
+    "category": "paper_structure",
+    "text": "标题、摘要与关键词 本节围绕“标题、摘要与关键词”展开，当前为最小可用草稿。",
+    "metadata": {
+      "section_key": "firstPage"
+    }
+  },
+  {
+    "memory_id": "e4b19da9-8d0f-4f0a-bb4e-0a5c03f1c994",
+    "task_id": "benchmark-opt-001",
+    "category": "paper_structure",
+    "text": "问题重述 应急物资调度优化\n背景：多个仓库需要向多个受灾点配送应急物资。",
+    "metadata": {
+      "section_key": "RepeatQues"
+    }
+  },
+  {
+    "memory_id": "fe48c2a9-d900-4c6c-8105-94f1372e62f8",
+    "task_id": "benchmark-opt-001",
+    "category": "paper_structure",
+    "text": "问题分析 本节围绕“问题分析”展开，当前为最小可用草稿。",
+    "metadata": {
+      "section_key": "analysisQues"
+    }
+  },
+  {
+    "memory_id": "98353ecb-00f2-4fd8-bb57-ae9807ca57f2",
+    "task_id": "benchmark-opt-001",
+    "category": "paper_structure",
+    "text": "模型假设 - 题目提供的数据真实可靠，且能代表研究对象的主要特征。\n- 未明确给出的外部冲击因素在建模周期内保持稳定。\n- 数据预处理不会改变总体规律，只用于消除明显异常与缺失。",
+    "metadata": {
+      "section_key": "modelAssumption"
+    }
+  },
+  {
+    "memory_id": "2fb69ae0-8d49-4709-b8e3-f0385b58a9f7",
+    "task_id": "benchmark-opt-001",
+    "category": "paper_structure",
+    "text": "符号说明与数据预处理 本节围绕“符号说明与数据预处理”展开，当前为最小可用草稿。",
+    "metadata": {
+      "section_key": "symbol"
+    }
+  },
+  {
+    "memory_id": "0f71187d-313c-4222-8108-e8521b2a7dc8",
+    "task_id": "benchmark-opt-001",
+    "category": "paper_structure",
+    "text": "描述性统计与EDA Mock code execution completed for eda.",
+    "metadata": {
+      "section_key": "eda"
+    }
+  },
+  {
+    "memory_id": "573ab16d-c2ea-4c8e-aca6-accf0a222fb7",
+    "task_id": "benchmark-opt-001",
+    "category": "paper_structure",
+    "text": "问题1模型的建立与求解 Mock code execution completed for ques1.",
+    "metadata": {
+      "section_key": "ques1"
+    }
+  },
+  {
+    "memory_id": "51f153c6-2386-4c1e-8857-276bc4cd30bc",
+    "task_id": "benchmark-opt-001",
+    "category": "paper_structure",
+    "text": "问题2模型的建立与求解 Mock code execution completed for ques2.",
+    "metadata": {
+      "section_key": "ques2"
+    }
+  },
+  {
+    "memory_id": "086267d2-3099-4f6f-b1ba-cbb60014b6a9",
+    "task_id": "benchmark-opt-001",
+    "category": "paper_structure",
+    "text": "敏感性分析 Mock code execution completed for sensitivity_analysis.",
+    "metadata": {
+      "section_key": "sensitivity_analysis"
+    }
+  },
+  {
+    "memory_id": "4771f49c-6f6d-4834-960c-68540f56da70",
+    "task_id": "benchmark-opt-001",
+    "category": "paper_structure",
+    "text": "模型评价 本节围绕“模型评价”展开，当前为最小可用草稿。",
+    "metadata": {
+      "section_key": "judge"
+    }
+  },
+  {
+    "memory_id": "47dd27f5-fa00-4722-8993-49fa94a8afc0",
+    "task_id": "benchmark-opt-001",
+    "category": "reference",
+    "text": "Mock Paper 1: 应急物资调度优化 应急物资调度优化",
+    "metadata": {
+      "reference_id": "635a01c6-ac5b-4496-91a7-db9f21d641e2"
+    }
+  },
+  {
+    "memory_id": "e539f24f-2ba6-4e4f-881a-b1e8759d92dd",
+    "task_id": "benchmark-opt-001",
+    "category": "reference",
+    "text": "Mock Paper 2: 应急物资调度优化 应急物资调度优化",
+    "metadata": {
+      "reference_id": "d710ca24-7db6-466c-98e6-a5e87f59b3af"
+    }
+  },
+  {
+    "memory_id": "61eb8ea1-836a-4f22-bdde-b7b4258b9691",
+    "task_id": "benchmark-opt-001",
+    "category": "reference",
+    "text": "Mock Paper 3: 应急物资调度优化 应急物资调度优化",
+    "metadata": {
+      "reference_id": "9225600c-de59-4a34-bf9c-16e9b950956c"
+    }
+  },
+  {
+    "memory_id": "5baeb23d-862f-4884-b1a8-e1cd1c02fbaf",
+    "task_id": "benchmark-opt-001",
+    "category": "reference",
+    "text": "Mock Paper 4: 应急物资调度优化 应急物资调度优化",
+    "metadata": {
+      "reference_id": "337f89a4-343a-4c80-b4a0-eaab4af2d980"
+    }
+  },
+  {
+    "memory_id": "3c6c4e52-1189-4b2c-bb00-ec6af298bc1a",
+    "task_id": "benchmark-opt-001",
+    "category": "reference",
+    "text": "Mock Paper 5: 应急物资调度优化 应急物资调度优化",
+    "metadata": {
+      "reference_id": "ef79e2d9-10fc-4768-a401-72b6c41a3860"
+    }
+  },
+  {
+    "memory_id": "773e2200-3481-4a82-9294-7fbf02e8f557",
+    "task_id": "benchmark-opt-001",
+    "category": "reference",
+    "text": "Mock Paper 1: 在运输成本最小的前提下，确定配送方案。 在运输成本最小的前提下，确定配送方案。",
+    "metadata": {
+      "reference_id": "2fc3f580-ec10-4cf3-9a43-7b793abb88f2"
+    }
+  },
+  {
+    "memory_id": "4cc63a3a-4199-41a3-b967-62a1891b5c2e",
+    "task_id": "benchmark-opt-001",
+    "category": "reference",
+    "text": "Mock Paper 2: 在运输成本最小的前提下，确定配送方案。 在运输成本最小的前提下，确定配送方案。",
+    "metadata": {
+      "reference_id": "bb7bf746-4fcb-4a71-9b5c-12278ae62f69"
+    }
+  },
+  {
+    "memory_id": "b1c1deaa-8a36-477d-873a-4b754149680c",
+    "task_id": "benchmark-opt-001",
+    "category": "reference",
+    "text": "Mock Paper 3: 在运输成本最小的前提下，确定配送方案。 在运输成本最小的前提下，确定配送方案。",
+    "metadata": {
+      "reference_id": "2b3db546-6036-4c9e-a7c0-9e9acce27189"
+    }
+  },
+  {
+    "memory_id": "ab6745c7-bb88-46a8-84b0-d3ef8227573c",
+    "task_id": "benchmark-opt-001",
+    "category": "reference",
+    "text": "Mock Paper 4: 在运输成本最小的前提下，确定配送方案。 在运输成本最小的前提下，确定配送方案。",
+    "metadata": {
+      "reference_id": "46fa3193-1d18-4891-9294-1ae15f83b405"
+    }
+  },
+  {
+    "memory_id": "79538674-97c6-401b-9394-6f899e97dca4",
+    "task_id": "benchmark-opt-001",
+    "category": "reference",
+    "text": "Mock Paper 5: 在运输成本最小的前提下，确定配送方案。 在运输成本最小的前提下，确定配送方案。",
+    "metadata": {
+      "reference_id": "06dac7cf-0a36-4ff0-96de-bac0e9f5b61b"
+    }
+  },
+  {
+    "memory_id": "c88a945b-65ad-41c5-8f98-9f84bf393747",
+    "task_id": "benchmark-opt-001",
+    "category": "reference",
+    "text": "Mock Paper 1: 考虑道路中断概率后，评估调度方案的稳健性。 考虑道路中断概率后，评估调度方案的稳健性。",
+    "metadata": {
+      "reference_id": "ef48563b-63de-4887-af2f-cec958695eb4"
+    }
+  },
+  {
+    "memory_id": "173b9ab6-d433-4527-9d13-a422ca7c878b",
+    "task_id": "benchmark-opt-001",
+    "category": "reference",
+    "text": "Mock Paper 2: 考虑道路中断概率后，评估调度方案的稳健性。 考虑道路中断概率后，评估调度方案的稳健性。",
+    "metadata": {
+      "reference_id": "37a1e921-7a9e-4125-a1cd-6e5a7559922a"
+    }
+  },
+  {
+    "memory_id": "4e8b4181-a23f-4d67-a6c4-c76a2a07485a",
+    "task_id": "benchmark-opt-001",
+    "category": "reference",
+    "text": "Mock Paper 3: 考虑道路中断概率后，评估调度方案的稳健性。 考虑道路中断概率后，评估调度方案的稳健性。",
+    "metadata": {
+      "reference_id": "aaf9b0a4-cd5c-420e-85d6-1839c4d4243b"
+    }
+  },
+  {
+    "memory_id": "e89de3f2-e46e-4e59-aec2-528a2dd19112",
+    "task_id": "benchmark-opt-001",
+    "category": "reference",
+    "text": "Mock Paper 4: 考虑道路中断概率后，评估调度方案的稳健性。 考虑道路中断概率后，评估调度方案的稳健性。",
+    "metadata": {
+      "reference_id": "ca6516b8-c6c0-4ef2-9038-a05afd48b1bd"
+    }
+  },
+  {
+    "memory_id": "b86c2db5-c317-40b8-94a5-0566d9998fc1",
+    "task_id": "benchmark-opt-001",
+    "category": "reference",
+    "text": "Mock Paper 5: 考虑道路中断概率后，评估调度方案的稳健性。 考虑道路中断概率后，评估调度方案的稳健性。",
+    "metadata": {
+      "reference_id": "16373c8a-0486-43fc-823e-a5ecce4f7359"
+    }
+  },
+  {
+    "memory_id": "0c2cae76-fdf1-4350-acaf-8495c43c9371",
+    "task_id": "benchmark-parse-route-001",
+    "category": "route",
+    "text": "Primary Evidence-Driven Route 基于问题类型匹配建模方法，优先保证可验证性、可解释性和论文完成度。",
+    "metadata": {
+      "route_id": "6f23461f-37b4-4f2c-a418-0ab32628ccd4",
+      "score": 0.82
+    }
+  },
+  {
+    "memory_id": "f585606d-b6a3-4039-b08a-b82de8a4205d",
+    "task_id": "benchmark-parse-route-001",
+    "category": "route",
+    "text": "Conservative Baseline Route 优先使用简单统计与规则化方法，确保在有限时间内交付稳定结果。",
+    "metadata": {
+      "route_id": "00626576-c227-420c-8855-4746192ea204",
+      "score": 0.65
+    }
+  },
+  {
+    "memory_id": "6db56f51-d65e-43fd-b6f1-dee6bc85da8e",
+    "task_id": "benchmark-parse-route-001",
+    "category": "experiment",
+    "text": "ques1 Mock code execution completed for ques1. ",
+    "metadata": {
+      "experiment_id": "e0059d3b-4e85-4079-9226-05cb9f931061"
+    }
+  },
+  {
+    "memory_id": "41242e45-0faf-4915-b3c9-94d91b1839b1",
+    "task_id": "benchmark-parse-route-001",
+    "category": "experiment",
+    "text": "ques2 Mock code execution completed for ques2. ",
+    "metadata": {
+      "experiment_id": "bee78926-33c8-496f-9017-37c786f57e9f"
+    }
+  },
+  {
+    "memory_id": "c2f04273-57b0-463e-bc82-1bf8a9b1b1f0",
+    "task_id": "benchmark-parse-route-001",
+    "category": "experiment",
+    "text": "eda Mock code execution completed for eda. ",
+    "metadata": {
+      "experiment_id": "09514f5c-bc81-41ef-9676-e136ccd29156"
+    }
+  },
+  {
+    "memory_id": "2965be70-40af-42a5-88b0-09a75185737f",
+    "task_id": "benchmark-parse-route-001",
+    "category": "experiment",
+    "text": "sensitivity_analysis Mock code execution completed for sensitivity_analysis. ",
+    "metadata": {
+      "experiment_id": "3956c51f-c2bb-41ae-b0ce-1d735d9be2ff"
+    }
+  },
+  {
+    "memory_id": "9c91c7c4-1c86-42e7-b761-5b35a6a47402",
+    "task_id": "benchmark-parse-route-001",
+    "category": "paper_structure",
+    "text": "标题、摘要与关键词 本节围绕“标题、摘要与关键词”展开，当前为最小可用草稿。",
+    "metadata": {
+      "section_key": "firstPage"
+    }
+  },
+  {
+    "memory_id": "2f7a76eb-09f5-410b-b91e-2931f8e80dd9",
+    "task_id": "benchmark-parse-route-001",
+    "category": "paper_structure",
+    "text": "问题重述 城市交通拥堵治理问题\n背景：某市希望分析高峰时段拥堵成因并提出治理方案。",
+    "metadata": {
+      "section_key": "RepeatQues"
+    }
+  },
+  {
+    "memory_id": "4975ea60-fd2e-4501-bf52-cbfd8372e196",
+    "task_id": "benchmark-parse-route-001",
+    "category": "paper_structure",
+    "text": "问题分析 本节围绕“问题分析”展开，当前为最小可用草稿。",
+    "metadata": {
+      "section_key": "analysisQues"
+    }
+  },
+  {
+    "memory_id": "71ff8d67-cd75-4e70-a5d8-fa9d6c57d0c9",
+    "task_id": "benchmark-parse-route-001",
+    "category": "paper_structure",
+    "text": "模型假设 - 题目提供的数据真实可靠，且能代表研究对象的主要特征。\n- 未明确给出的外部冲击因素在建模周期内保持稳定。\n- 数据预处理不会改变总体规律，只用于消除明显异常与缺失。",
+    "metadata": {
+      "section_key": "modelAssumption"
+    }
+  },
+  {
+    "memory_id": "7bb77179-8309-4dc7-944f-d94acc5bf267",
+    "task_id": "benchmark-parse-route-001",
+    "category": "paper_structure",
+    "text": "符号说明与数据预处理 本节围绕“符号说明与数据预处理”展开，当前为最小可用草稿。",
+    "metadata": {
+      "section_key": "symbol"
+    }
+  },
+  {
+    "memory_id": "43180e74-02ae-4c90-b4d4-ec1e2064bd15",
+    "task_id": "benchmark-parse-route-001",
+    "category": "paper_structure",
+    "text": "描述性统计与EDA Mock code execution completed for eda.",
+    "metadata": {
+      "section_key": "eda"
+    }
+  },
+  {
+    "memory_id": "bcc11cf7-77b0-4a92-abd5-1fbac29bdf5e",
+    "task_id": "benchmark-parse-route-001",
+    "category": "paper_structure",
+    "text": "问题1模型的建立与求解 Mock code execution completed for ques1.",
+    "metadata": {
+      "section_key": "ques1"
+    }
+  },
+  {
+    "memory_id": "792405b1-f20c-44f0-a5cf-0c0d0faed7cb",
+    "task_id": "benchmark-parse-route-001",
+    "category": "paper_structure",
+    "text": "问题2模型的建立与求解 Mock code execution completed for ques2.",
+    "metadata": {
+      "section_key": "ques2"
+    }
+  },
+  {
+    "memory_id": "efb550d8-6a0c-4753-bbbe-63ac06d2b5d9",
+    "task_id": "benchmark-parse-route-001",
+    "category": "paper_structure",
+    "text": "敏感性分析 Mock code execution completed for sensitivity_analysis.",
+    "metadata": {
+      "section_key": "sensitivity_analysis"
+    }
+  },
+  {
+    "memory_id": "58f8895b-2ef2-4fbc-8bd1-4cc2740fffc5",
+    "task_id": "benchmark-parse-route-001",
+    "category": "paper_structure",
+    "text": "模型评价 本节围绕“模型评价”展开，当前为最小可用草稿。",
+    "metadata": {
+      "section_key": "judge"
+    }
+  },
+  {
+    "memory_id": "73cb284a-086f-4aa9-9c5a-aa429b619583",
+    "task_id": "benchmark-parse-route-001",
+    "category": "reference",
+    "text": "Mock Paper 1: 城市交通拥堵治理问题 城市交通拥堵治理问题",
+    "metadata": {
+      "reference_id": "06759571-9b09-4665-b551-c1b4daefbab4"
+    }
+  },
+  {
+    "memory_id": "e59589c9-4b34-450c-a3a4-ed29485907bc",
+    "task_id": "benchmark-parse-route-001",
+    "category": "reference",
+    "text": "Mock Paper 2: 城市交通拥堵治理问题 城市交通拥堵治理问题",
+    "metadata": {
+      "reference_id": "b431349d-f0ff-4aea-a1ef-d20b8c220009"
+    }
+  },
+  {
+    "memory_id": "ce77d607-eb12-4543-b413-19656986b630",
+    "task_id": "benchmark-parse-route-001",
+    "category": "reference",
+    "text": "Mock Paper 3: 城市交通拥堵治理问题 城市交通拥堵治理问题",
+    "metadata": {
+      "reference_id": "76562e68-581b-4558-bf99-c21d9879d3e8"
+    }
+  },
+  {
+    "memory_id": "4fe62b9e-b460-4946-bb60-6a10d0e522ff",
+    "task_id": "benchmark-parse-route-001",
+    "category": "reference",
+    "text": "Mock Paper 4: 城市交通拥堵治理问题 城市交通拥堵治理问题",
+    "metadata": {
+      "reference_id": "01d832ab-0f39-4504-ae8d-3d37b29bf136"
+    }
+  },
+  {
+    "memory_id": "ad3642f2-4f75-4e98-a863-c7f383d0545a",
+    "task_id": "benchmark-parse-route-001",
+    "category": "reference",
+    "text": "Mock Paper 5: 城市交通拥堵治理问题 城市交通拥堵治理问题",
+    "metadata": {
+      "reference_id": "e2d15ead-221f-4720-be71-9bef93f62a81"
+    }
+  },
+  {
+    "memory_id": "77c2de1b-7c08-4c21-b65c-069e0a260732",
+    "task_id": "benchmark-parse-route-001",
+    "category": "reference",
+    "text": "Mock Paper 1: 根据历史流量数据分析拥堵的主要影响因素。 根据历史流量数据分析拥堵的主要影响因素。",
+    "metadata": {
+      "reference_id": "39388705-4eb4-43ad-90ae-451257c0d855"
+    }
+  },
+  {
+    "memory_id": "21cfd5af-7190-4649-980e-c0763f336ac1",
+    "task_id": "benchmark-parse-route-001",
+    "category": "reference",
+    "text": "Mock Paper 2: 根据历史流量数据分析拥堵的主要影响因素。 根据历史流量数据分析拥堵的主要影响因素。",
+    "metadata": {
+      "reference_id": "2d670c88-0011-4d7f-b4eb-1ad116285051"
+    }
+  },
+  {
+    "memory_id": "a3466c7f-b6cb-442b-b43e-5cd9c4db24af",
+    "task_id": "benchmark-parse-route-001",
+    "category": "reference",
+    "text": "Mock Paper 3: 根据历史流量数据分析拥堵的主要影响因素。 根据历史流量数据分析拥堵的主要影响因素。",
+    "metadata": {
+      "reference_id": "8e2cf0ba-9e62-4c24-a0ef-ee47020afde0"
+    }
+  },
+  {
+    "memory_id": "6d8bbb99-4e01-44bb-a84e-498612291ee7",
+    "task_id": "benchmark-parse-route-001",
+    "category": "reference",
+    "text": "Mock Paper 4: 根据历史流量数据分析拥堵的主要影响因素。 根据历史流量数据分析拥堵的主要影响因素。",
+    "metadata": {
+      "reference_id": "413a35ae-93d6-4824-98d9-d3feddecbbc4"
+    }
+  },
+  {
+    "memory_id": "6ab6e735-ded4-4970-957f-2b2a7d057389",
+    "task_id": "benchmark-parse-route-001",
+    "category": "reference",
+    "text": "Mock Paper 5: 根据历史流量数据分析拥堵的主要影响因素。 根据历史流量数据分析拥堵的主要影响因素。",
+    "metadata": {
+      "reference_id": "9a2a3a12-239f-4df2-beba-81c54df0f8b3"
+    }
+  },
+  {
+    "memory_id": "582332b2-3563-416a-b3e9-c1f4de1eb261",
+    "task_id": "benchmark-parse-route-001",
+    "category": "reference",
+    "text": "Mock Paper 1: 设计一个能够预测未来一周高峰拥堵指数的模型。 设计一个能够预测未来一周高峰拥堵指数的模型。",
+    "metadata": {
+      "reference_id": "8569a677-a813-4a58-8cda-a950d33cfdc2"
+    }
+  },
+  {
+    "memory_id": "9ce50aee-d2bb-4965-9864-64fe4f42aae7",
+    "task_id": "benchmark-parse-route-001",
+    "category": "reference",
+    "text": "Mock Paper 2: 设计一个能够预测未来一周高峰拥堵指数的模型。 设计一个能够预测未来一周高峰拥堵指数的模型。",
+    "metadata": {
+      "reference_id": "26cf5e4b-bfba-416b-b9d8-da29851288e4"
+    }
+  },
+  {
+    "memory_id": "16b2ebb6-4774-4267-a1e7-3dad84dad6b0",
+    "task_id": "benchmark-parse-route-001",
+    "category": "reference",
+    "text": "Mock Paper 3: 设计一个能够预测未来一周高峰拥堵指数的模型。 设计一个能够预测未来一周高峰拥堵指数的模型。",
+    "metadata": {
+      "reference_id": "f9cb62c3-ade4-4556-bee2-f2c16f292c11"
+    }
+  },
+  {
+    "memory_id": "d941619b-f7f6-488c-9584-e427b87fa9ad",
+    "task_id": "benchmark-parse-route-001",
+    "category": "reference",
+    "text": "Mock Paper 4: 设计一个能够预测未来一周高峰拥堵指数的模型。 设计一个能够预测未来一周高峰拥堵指数的模型。",
+    "metadata": {
+      "reference_id": "888dbd3f-74f3-4c14-9ce6-8aae0e3f615a"
+    }
+  },
+  {
+    "memory_id": "14f01d05-5650-4950-9f4b-601c644cca8d",
+    "task_id": "benchmark-parse-route-001",
+    "category": "reference",
+    "text": "Mock Paper 5: 设计一个能够预测未来一周高峰拥堵指数的模型。 设计一个能够预测未来一周高峰拥堵指数的模型。",
+    "metadata": {
+      "reference_id": "8f04f023-bdb7-4dba-ae0a-ec7d269666e3"
+    }
+  },
+  {
+    "memory_id": "fd5e1856-b987-4c22-9b54-ebef4e2120ee",
+    "task_id": "benchmark-eval-001",
+    "category": "route",
+    "text": "Primary Evidence-Driven Route 基于问题类型匹配建模方法，优先保证可验证性、可解释性和论文完成度。",
+    "metadata": {
+      "route_id": "e2892ad5-a61d-471d-8cc1-e49203874e78",
+      "score": 0.82
+    }
+  },
+  {
+    "memory_id": "e6aaa85b-0200-4948-a6ea-d9bf63d8fcfd",
+    "task_id": "benchmark-eval-001",
+    "category": "route",
+    "text": "Conservative Baseline Route 优先使用简单统计与规则化方法，确保在有限时间内交付稳定结果。",
+    "metadata": {
+      "route_id": "5e6bd090-a1b8-4f7c-8d01-0e7503c6ffe6",
+      "score": 0.65
+    }
+  },
+  {
+    "memory_id": "fade5414-1cf8-43ca-b367-abb2715ac62c",
+    "task_id": "benchmark-eval-001",
+    "category": "experiment",
+    "text": "ques1 Mock code execution completed for ques1. ",
+    "metadata": {
+      "experiment_id": "adad55e4-6bc2-4449-ba9f-ab742b67b073"
+    }
+  },
+  {
+    "memory_id": "9456a5a3-1c93-4a64-874f-3dc0248a9b55",
+    "task_id": "benchmark-eval-001",
+    "category": "experiment",
+    "text": "ques2 Mock code execution completed for ques2. ",
+    "metadata": {
+      "experiment_id": "e307b0d6-2286-4ff0-859c-9f6aafeb1100"
+    }
+  },
+  {
+    "memory_id": "3bfe1c1c-b3fe-4016-96d0-e9c0f1ef4f3c",
+    "task_id": "benchmark-eval-001",
+    "category": "experiment",
+    "text": "eda Mock code execution completed for eda. ",
+    "metadata": {
+      "experiment_id": "ac7d9410-243e-4b2f-914e-427c71afecbd"
+    }
+  },
+  {
+    "memory_id": "99161f01-9752-4356-9c3d-e473622164d5",
+    "task_id": "benchmark-eval-001",
+    "category": "experiment",
+    "text": "sensitivity_analysis Mock code execution completed for sensitivity_analysis. ",
+    "metadata": {
+      "experiment_id": "9f2bb2c2-b1ea-40d6-8f9b-ba2f4d92b5c1"
+    }
+  },
+  {
+    "memory_id": "e4683da4-72d9-4740-9f78-03d6cb0f14c9",
+    "task_id": "benchmark-eval-001",
+    "category": "paper_structure",
+    "text": "标题、摘要与关键词 本节围绕“标题、摘要与关键词”展开，当前为最小可用草稿。",
+    "metadata": {
+      "section_key": "firstPage"
+    }
+  },
+  {
+    "memory_id": "68b0de6c-cc32-4ea2-a73e-95e1cefad989",
+    "task_id": "benchmark-eval-001",
+    "category": "paper_structure",
+    "text": "问题重述 企业创新能力评价\n背景：某园区需要建立企业创新能力评价体系。",
+    "metadata": {
+      "section_key": "RepeatQues"
+    }
+  },
+  {
+    "memory_id": "d5575c2c-e1a9-4cc6-988a-d848a9d5c979",
+    "task_id": "benchmark-eval-001",
+    "category": "paper_structure",
+    "text": "问题分析 本节围绕“问题分析”展开，当前为最小可用草稿。",
+    "metadata": {
+      "section_key": "analysisQues"
+    }
+  },
+  {
+    "memory_id": "b7baa173-80f8-4f1e-96dc-1cafea8e1c1c",
+    "task_id": "benchmark-eval-001",
+    "category": "paper_structure",
+    "text": "模型假设 - 题目提供的数据真实可靠，且能代表研究对象的主要特征。\n- 未明确给出的外部冲击因素在建模周期内保持稳定。\n- 数据预处理不会改变总体规律，只用于消除明显异常与缺失。",
+    "metadata": {
+      "section_key": "modelAssumption"
+    }
+  },
+  {
+    "memory_id": "c68dbc4c-9745-41bf-b5ba-a30e68d261f5",
+    "task_id": "benchmark-eval-001",
+    "category": "paper_structure",
+    "text": "符号说明与数据预处理 本节围绕“符号说明与数据预处理”展开，当前为最小可用草稿。",
+    "metadata": {
+      "section_key": "symbol"
+    }
+  },
+  {
+    "memory_id": "0d9eb49b-259c-4b10-bede-4d4d67763c1e",
+    "task_id": "benchmark-eval-001",
+    "category": "paper_structure",
+    "text": "描述性统计与EDA Mock code execution completed for eda.",
+    "metadata": {
+      "section_key": "eda"
+    }
+  },
+  {
+    "memory_id": "e5fc59b2-22ae-4c89-b60a-34184b667d95",
+    "task_id": "benchmark-eval-001",
+    "category": "paper_structure",
+    "text": "问题1模型的建立与求解 Mock code execution completed for ques1.",
+    "metadata": {
+      "section_key": "ques1"
+    }
+  },
+  {
+    "memory_id": "ded2a233-efd0-473d-86b7-49aa250937ed",
+    "task_id": "benchmark-eval-001",
+    "category": "paper_structure",
+    "text": "问题2模型的建立与求解 Mock code execution completed for ques2.",
+    "metadata": {
+      "section_key": "ques2"
+    }
+  },
+  {
+    "memory_id": "2c78134f-4113-4220-87ed-bf20902da63e",
+    "task_id": "benchmark-eval-001",
+    "category": "paper_structure",
+    "text": "敏感性分析 Mock code execution completed for sensitivity_analysis.",
+    "metadata": {
+      "section_key": "sensitivity_analysis"
+    }
+  },
+  {
+    "memory_id": "b0ff93a1-c4ac-4dbe-a80e-b24b8e377d61",
+    "task_id": "benchmark-eval-001",
+    "category": "paper_structure",
+    "text": "模型评价 本节围绕“模型评价”展开，当前为最小可用草稿。",
+    "metadata": {
+      "section_key": "judge"
+    }
+  },
+  {
+    "memory_id": "119de837-2607-4857-b53b-a927e0f604af",
+    "task_id": "benchmark-eval-001",
+    "category": "reference",
+    "text": "Mock Paper 1: 企业创新能力评价 企业创新能力评价",
+    "metadata": {
+      "reference_id": "b3d7ed56-5d89-49c3-bd5c-2ee5ad6fe830"
+    }
+  },
+  {
+    "memory_id": "40d31b83-0736-4643-8037-4e3d7de2a1f5",
+    "task_id": "benchmark-eval-001",
+    "category": "reference",
+    "text": "Mock Paper 2: 企业创新能力评价 企业创新能力评价",
+    "metadata": {
+      "reference_id": "d823faa2-07b9-497c-8296-d074da9c73f8"
+    }
+  },
+  {
+    "memory_id": "5394a59c-5c35-4138-a72d-3d7d5420ab99",
+    "task_id": "benchmark-eval-001",
+    "category": "reference",
+    "text": "Mock Paper 3: 企业创新能力评价 企业创新能力评价",
+    "metadata": {
+      "reference_id": "5517ddd5-6dda-4ff1-a929-62765629ec08"
+    }
+  },
+  {
+    "memory_id": "5e2a06be-73f2-432b-be41-fa0222decf0c",
+    "task_id": "benchmark-eval-001",
+    "category": "reference",
+    "text": "Mock Paper 4: 企业创新能力评价 企业创新能力评价",
+    "metadata": {
+      "reference_id": "aeb0ef8a-250a-4a29-b185-63545625788a"
+    }
+  },
+  {
+    "memory_id": "0ae89587-30f8-4425-a328-4dc4bf8f3e54",
+    "task_id": "benchmark-eval-001",
+    "category": "reference",
+    "text": "Mock Paper 5: 企业创新能力评价 企业创新能力评价",
+    "metadata": {
+      "reference_id": "afebbfba-790b-4e9b-a166-6c5dfacf52c0"
+    }
+  },
+  {
+    "memory_id": "852bd602-d23d-4c59-afb0-ae6ee3c7a979",
+    "task_id": "benchmark-eval-001",
+    "category": "reference",
+    "text": "Mock Paper 1: 构建指标体系并完成企业排序。 构建指标体系并完成企业排序。",
+    "metadata": {
+      "reference_id": "8da82bdc-af42-4185-bfac-ae2c554d8edd"
+    }
+  },
+  {
+    "memory_id": "b20f362e-00bb-4f2e-b3d9-5f8893daa113",
+    "task_id": "benchmark-eval-001",
+    "category": "reference",
+    "text": "Mock Paper 2: 构建指标体系并完成企业排序。 构建指标体系并完成企业排序。",
+    "metadata": {
+      "reference_id": "8881ce4c-c100-4e94-bdb6-906414ff9385"
+    }
+  },
+  {
+    "memory_id": "44bb999d-1f15-43ee-9431-22ecd09a24fe",
+    "task_id": "benchmark-eval-001",
+    "category": "reference",
+    "text": "Mock Paper 3: 构建指标体系并完成企业排序。 构建指标体系并完成企业排序。",
+    "metadata": {
+      "reference_id": "adb473ae-372b-4c56-af19-5bbdde3c4bc4"
+    }
+  },
+  {
+    "memory_id": "0ab8a217-1ccb-4a0c-97fa-2e48e2a13b64",
+    "task_id": "benchmark-eval-001",
+    "category": "reference",
+    "text": "Mock Paper 4: 构建指标体系并完成企业排序。 构建指标体系并完成企业排序。",
+    "metadata": {
+      "reference_id": "ab2ce308-f3d0-49a9-ae28-17f1c98e9a6c"
+    }
+  },
+  {
+    "memory_id": "9707c0f1-5be4-470e-9d79-697b4995134f",
+    "task_id": "benchmark-eval-001",
+    "category": "reference",
+    "text": "Mock Paper 5: 构建指标体系并完成企业排序。 构建指标体系并完成企业排序。",
+    "metadata": {
+      "reference_id": "802806d3-e97b-4dc6-a363-4476c73f72f7"
+    }
+  },
+  {
+    "memory_id": "45d10440-0494-48a1-a8a3-08e4d3823157",
+    "task_id": "benchmark-eval-001",
+    "category": "reference",
+    "text": "Mock Paper 1: 分析关键指标变化对排序结果的影响。 分析关键指标变化对排序结果的影响。",
+    "metadata": {
+      "reference_id": "1073a305-cdbc-40bf-9f06-88bbbacae314"
+    }
+  },
+  {
+    "memory_id": "489483a8-75aa-4b05-b48b-aefebd045530",
+    "task_id": "benchmark-eval-001",
+    "category": "reference",
+    "text": "Mock Paper 2: 分析关键指标变化对排序结果的影响。 分析关键指标变化对排序结果的影响。",
+    "metadata": {
+      "reference_id": "a7f4c51e-aa7c-4120-ba3d-228a67cd13f7"
+    }
+  },
+  {
+    "memory_id": "da224240-e808-471f-9fa2-3b04778e42e1",
+    "task_id": "benchmark-eval-001",
+    "category": "reference",
+    "text": "Mock Paper 3: 分析关键指标变化对排序结果的影响。 分析关键指标变化对排序结果的影响。",
+    "metadata": {
+      "reference_id": "38b7865c-608d-45ff-b1bb-d19adacb6c87"
+    }
+  },
+  {
+    "memory_id": "c1f19968-1c89-4821-a712-6af7268fa2c6",
+    "task_id": "benchmark-eval-001",
+    "category": "reference",
+    "text": "Mock Paper 4: 分析关键指标变化对排序结果的影响。 分析关键指标变化对排序结果的影响。",
+    "metadata": {
+      "reference_id": "8e8b59be-2454-4ded-9d80-4a0db320f540"
+    }
+  },
+  {
+    "memory_id": "9908e202-4c81-4ca8-8191-34e08eeb4a7c",
+    "task_id": "benchmark-eval-001",
+    "category": "reference",
+    "text": "Mock Paper 5: 分析关键指标变化对排序结果的影响。 分析关键指标变化对排序结果的影响。",
+    "metadata": {
+      "reference_id": "1aefe5cc-9429-4a67-9ed6-b74577f7c1ea"
+    }
+  },
+  {
+    "memory_id": "fa594556-bad8-40de-aecc-bdb3e15353b2",
+    "task_id": "benchmark-opt-001",
+    "category": "route",
+    "text": "Primary Evidence-Driven Route 基于问题类型匹配建模方法，优先保证可验证性、可解释性和论文完成度。",
+    "metadata": {
+      "route_id": "82d09276-5f54-49dc-a886-3f02fbd83c49",
+      "score": 0.82
+    }
+  },
+  {
+    "memory_id": "58354b5c-ddd4-4129-b81a-7c8740a8ea55",
+    "task_id": "benchmark-opt-001",
+    "category": "route",
+    "text": "Conservative Baseline Route 优先使用简单统计与规则化方法，确保在有限时间内交付稳定结果。",
+    "metadata": {
+      "route_id": "a1d8d166-1ef0-418f-8929-58aa1d494f81",
+      "score": 0.65
+    }
+  },
+  {
+    "memory_id": "14bb3c3f-917e-424f-8434-2553e0d7b17a",
+    "task_id": "benchmark-opt-001",
+    "category": "experiment",
+    "text": "ques1 Mock code execution completed for ques1. ",
+    "metadata": {
+      "experiment_id": "6fd88422-a2c9-455a-9110-9a0ce2e9bc65"
+    }
+  },
+  {
+    "memory_id": "ee2e3314-0cc7-4db2-8d3b-eedb74cc8db5",
+    "task_id": "benchmark-opt-001",
+    "category": "experiment",
+    "text": "ques2 Mock code execution completed for ques2. ",
+    "metadata": {
+      "experiment_id": "401d9307-612d-4dc4-ad13-71e87835d881"
+    }
+  },
+  {
+    "memory_id": "786ec49b-fb24-48ca-a9aa-813b4bd28f9c",
+    "task_id": "benchmark-opt-001",
+    "category": "experiment",
+    "text": "eda Mock code execution completed for eda. ",
+    "metadata": {
+      "experiment_id": "3c509c73-cb6b-45ae-b6b1-a7f7bc77c606"
+    }
+  },
+  {
+    "memory_id": "00643c40-262b-4e81-af5e-fd922c91a5ea",
+    "task_id": "benchmark-opt-001",
+    "category": "experiment",
+    "text": "sensitivity_analysis Mock code execution completed for sensitivity_analysis. ",
+    "metadata": {
+      "experiment_id": "c98a611b-aca0-46f6-8f3d-c7202fa90b2d"
+    }
+  },
+  {
+    "memory_id": "81014035-8a01-4c18-a53a-3166a013b450",
+    "task_id": "benchmark-opt-001",
+    "category": "paper_structure",
+    "text": "标题、摘要与关键词 本节围绕“标题、摘要与关键词”展开，当前为最小可用草稿。",
+    "metadata": {
+      "section_key": "firstPage"
+    }
+  },
+  {
+    "memory_id": "bbb483e2-cff6-4bfc-84e8-d97eff41faf2",
+    "task_id": "benchmark-opt-001",
+    "category": "paper_structure",
+    "text": "问题重述 应急物资调度优化\n背景：多个仓库需要向多个受灾点配送应急物资。",
+    "metadata": {
+      "section_key": "RepeatQues"
+    }
+  },
+  {
+    "memory_id": "24e5ffc7-0e1f-4a91-b240-e12496c6dc8e",
+    "task_id": "benchmark-opt-001",
+    "category": "paper_structure",
+    "text": "问题分析 本节围绕“问题分析”展开，当前为最小可用草稿。",
+    "metadata": {
+      "section_key": "analysisQues"
+    }
+  },
+  {
+    "memory_id": "6ed77777-a071-4ece-9d23-d6a0ebe826d3",
+    "task_id": "benchmark-opt-001",
+    "category": "paper_structure",
+    "text": "模型假设 - 题目提供的数据真实可靠，且能代表研究对象的主要特征。\n- 未明确给出的外部冲击因素在建模周期内保持稳定。\n- 数据预处理不会改变总体规律，只用于消除明显异常与缺失。",
+    "metadata": {
+      "section_key": "modelAssumption"
+    }
+  },
+  {
+    "memory_id": "a71bb04e-85aa-4534-ba94-66591f6de7e1",
+    "task_id": "benchmark-opt-001",
+    "category": "paper_structure",
+    "text": "符号说明与数据预处理 本节围绕“符号说明与数据预处理”展开，当前为最小可用草稿。",
+    "metadata": {
+      "section_key": "symbol"
+    }
+  },
+  {
+    "memory_id": "7ebf916c-9cdf-482e-af7d-8e6ba08298ce",
+    "task_id": "benchmark-opt-001",
+    "category": "paper_structure",
+    "text": "描述性统计与EDA Mock code execution completed for eda.",
+    "metadata": {
+      "section_key": "eda"
+    }
+  },
+  {
+    "memory_id": "7ed40056-ef2a-405c-8eca-485d373143d3",
+    "task_id": "benchmark-opt-001",
+    "category": "paper_structure",
+    "text": "问题1模型的建立与求解 Mock code execution completed for ques1.",
+    "metadata": {
+      "section_key": "ques1"
+    }
+  },
+  {
+    "memory_id": "80597a56-57ac-4d4f-b006-8556c4ca977f",
+    "task_id": "benchmark-opt-001",
+    "category": "paper_structure",
+    "text": "问题2模型的建立与求解 Mock code execution completed for ques2.",
+    "metadata": {
+      "section_key": "ques2"
+    }
+  },
+  {
+    "memory_id": "2727619d-484e-45de-89e8-0b1eb3384562",
+    "task_id": "benchmark-opt-001",
+    "category": "paper_structure",
+    "text": "敏感性分析 Mock code execution completed for sensitivity_analysis.",
+    "metadata": {
+      "section_key": "sensitivity_analysis"
+    }
+  },
+  {
+    "memory_id": "71a444f3-3547-4aa0-97e2-c5a27386bce4",
+    "task_id": "benchmark-opt-001",
+    "category": "paper_structure",
+    "text": "模型评价 本节围绕“模型评价”展开，当前为最小可用草稿。",
+    "metadata": {
+      "section_key": "judge"
+    }
+  },
+  {
+    "memory_id": "20566a91-20f8-44d7-a7e1-5eca904b67d9",
+    "task_id": "benchmark-opt-001",
+    "category": "reference",
+    "text": "Mock Paper 1: 应急物资调度优化 应急物资调度优化",
+    "metadata": {
+      "reference_id": "ba42c4f1-a466-4317-a773-923fbba24ea7"
+    }
+  },
+  {
+    "memory_id": "1c375494-1653-437a-bd1f-13ed41f68372",
+    "task_id": "benchmark-opt-001",
+    "category": "reference",
+    "text": "Mock Paper 2: 应急物资调度优化 应急物资调度优化",
+    "metadata": {
+      "reference_id": "486bc67b-b1dc-458a-89e3-5b3aa3f2ba7d"
+    }
+  },
+  {
+    "memory_id": "c0d060e8-f2f1-4a23-86db-965e06473947",
+    "task_id": "benchmark-opt-001",
+    "category": "reference",
+    "text": "Mock Paper 3: 应急物资调度优化 应急物资调度优化",
+    "metadata": {
+      "reference_id": "a0457382-0811-40f2-91ac-9112cbfa05ef"
+    }
+  },
+  {
+    "memory_id": "a6efecc0-6071-4c19-8ec0-1c0e511d77d6",
+    "task_id": "benchmark-opt-001",
+    "category": "reference",
+    "text": "Mock Paper 4: 应急物资调度优化 应急物资调度优化",
+    "metadata": {
+      "reference_id": "092d5e15-9fd1-4131-a591-532beeb4134b"
+    }
+  },
+  {
+    "memory_id": "e111e2e5-f7af-4fc2-aff1-cb788fb4958a",
+    "task_id": "benchmark-opt-001",
+    "category": "reference",
+    "text": "Mock Paper 5: 应急物资调度优化 应急物资调度优化",
+    "metadata": {
+      "reference_id": "11fcd53b-c686-41e1-99f1-d0bb952cb080"
+    }
+  },
+  {
+    "memory_id": "f906ecbf-832d-4767-adae-88845661f3df",
+    "task_id": "benchmark-opt-001",
+    "category": "reference",
+    "text": "Mock Paper 1: 在运输成本最小的前提下，确定配送方案。 在运输成本最小的前提下，确定配送方案。",
+    "metadata": {
+      "reference_id": "73c0012d-06d6-4357-bab8-991eed1a3a69"
+    }
+  },
+  {
+    "memory_id": "61ad0582-9836-4051-9b38-463553cc46b3",
+    "task_id": "benchmark-opt-001",
+    "category": "reference",
+    "text": "Mock Paper 2: 在运输成本最小的前提下，确定配送方案。 在运输成本最小的前提下，确定配送方案。",
+    "metadata": {
+      "reference_id": "c6a0c68d-9878-4f9b-81fc-638518d113b7"
+    }
+  },
+  {
+    "memory_id": "b0f03623-50f4-49ed-a3fe-b3f31f63e577",
+    "task_id": "benchmark-opt-001",
+    "category": "reference",
+    "text": "Mock Paper 3: 在运输成本最小的前提下，确定配送方案。 在运输成本最小的前提下，确定配送方案。",
+    "metadata": {
+      "reference_id": "814d90ae-cf19-44a7-9e00-ea6b0262da15"
+    }
+  },
+  {
+    "memory_id": "22cce547-e9e6-402c-bb0e-7284fbac0d6d",
+    "task_id": "benchmark-opt-001",
+    "category": "reference",
+    "text": "Mock Paper 4: 在运输成本最小的前提下，确定配送方案。 在运输成本最小的前提下，确定配送方案。",
+    "metadata": {
+      "reference_id": "025a6bee-6d26-42ca-b74b-cf8d7bde5f28"
+    }
+  },
+  {
+    "memory_id": "afc290e3-4729-4ffe-b412-657200d2dbbe",
+    "task_id": "benchmark-opt-001",
+    "category": "reference",
+    "text": "Mock Paper 5: 在运输成本最小的前提下，确定配送方案。 在运输成本最小的前提下，确定配送方案。",
+    "metadata": {
+      "reference_id": "281e9a3e-52bc-402d-b728-ca4269477da4"
+    }
+  },
+  {
+    "memory_id": "7cba06bd-82a4-497e-a20b-7af729b4839f",
+    "task_id": "benchmark-opt-001",
+    "category": "reference",
+    "text": "Mock Paper 1: 考虑道路中断概率后，评估调度方案的稳健性。 考虑道路中断概率后，评估调度方案的稳健性。",
+    "metadata": {
+      "reference_id": "1a99af67-923f-4342-a0dd-535419cda925"
+    }
+  },
+  {
+    "memory_id": "e2ef2b7b-adce-4e5d-b7e6-b89a6c8a838b",
+    "task_id": "benchmark-opt-001",
+    "category": "reference",
+    "text": "Mock Paper 2: 考虑道路中断概率后，评估调度方案的稳健性。 考虑道路中断概率后，评估调度方案的稳健性。",
+    "metadata": {
+      "reference_id": "8b941e6b-1142-4d38-aa21-3c4ab9c619ec"
+    }
+  },
+  {
+    "memory_id": "a3552b3c-a0bd-4115-9e02-c02b323207d7",
+    "task_id": "benchmark-opt-001",
+    "category": "reference",
+    "text": "Mock Paper 3: 考虑道路中断概率后，评估调度方案的稳健性。 考虑道路中断概率后，评估调度方案的稳健性。",
+    "metadata": {
+      "reference_id": "4afde3d9-3ea0-4738-9b83-410ee01da99b"
+    }
+  },
+  {
+    "memory_id": "3c6ab594-c60b-4e55-8014-603566063463",
+    "task_id": "benchmark-opt-001",
+    "category": "reference",
+    "text": "Mock Paper 4: 考虑道路中断概率后，评估调度方案的稳健性。 考虑道路中断概率后，评估调度方案的稳健性。",
+    "metadata": {
+      "reference_id": "62631dfd-6796-4010-99a2-dfc9219943b9"
+    }
+  },
+  {
+    "memory_id": "9f461c38-fbc8-424f-bb36-a5f306efe52f",
+    "task_id": "benchmark-opt-001",
+    "category": "reference",
+    "text": "Mock Paper 5: 考虑道路中断概率后，评估调度方案的稳健性。 考虑道路中断概率后，评估调度方案的稳健性。",
+    "metadata": {
+      "reference_id": "9b3ff868-c5c3-4389-bf9e-2cf34417f5de"
+    }
+  },
+  {
+    "memory_id": "fe96ea55-6c70-40fd-83a1-4c85071ba982",
+    "task_id": "benchmark-parse-route-001",
+    "category": "route",
+    "text": "Primary Evidence-Driven Route 基于问题类型匹配建模方法，优先保证可验证性、可解释性和论文完成度。",
+    "metadata": {
+      "route_id": "6e65ef05-6101-4c29-94b0-7db3f4b21153",
+      "score": 0.82
+    }
+  },
+  {
+    "memory_id": "0d851188-a1ff-45ad-be00-09812a56bc55",
+    "task_id": "benchmark-parse-route-001",
+    "category": "route",
+    "text": "Conservative Baseline Route 优先使用简单统计与规则化方法，确保在有限时间内交付稳定结果。",
+    "metadata": {
+      "route_id": "85074f40-d05a-41bf-9456-79c50c63adf2",
+      "score": 0.65
+    }
+  },
+  {
+    "memory_id": "c5d33b72-13fc-4263-b927-8f81b24ce637",
+    "task_id": "benchmark-parse-route-001",
+    "category": "experiment",
+    "text": "ques1 Mock code execution completed for ques1. ",
+    "metadata": {
+      "experiment_id": "9a16d378-ced8-4635-8d0b-1c84aa4ddb4e"
+    }
+  },
+  {
+    "memory_id": "eb53759d-a530-41c0-8a0e-51e94131929b",
+    "task_id": "benchmark-parse-route-001",
+    "category": "experiment",
+    "text": "ques2 Mock code execution completed for ques2. ",
+    "metadata": {
+      "experiment_id": "58a6757b-64e2-4a63-a7d9-c9c7df12ca11"
+    }
+  },
+  {
+    "memory_id": "1ec6b95b-748c-4d49-97a9-382a898c7e18",
+    "task_id": "benchmark-parse-route-001",
+    "category": "experiment",
+    "text": "eda Mock code execution completed for eda. ",
+    "metadata": {
+      "experiment_id": "8c31314c-5940-473b-aa56-2c8bbd7b3168"
+    }
+  },
+  {
+    "memory_id": "e48e18c7-6057-4e7a-ad34-9bff9a149a85",
+    "task_id": "benchmark-parse-route-001",
+    "category": "experiment",
+    "text": "sensitivity_analysis Mock code execution completed for sensitivity_analysis. ",
+    "metadata": {
+      "experiment_id": "2987c246-94d2-4c9e-a644-af937256d18f"
+    }
+  },
+  {
+    "memory_id": "d3f20c15-5a8c-4ace-b4e1-2ff02a78d840",
+    "task_id": "benchmark-parse-route-001",
+    "category": "paper_structure",
+    "text": "标题、摘要与关键词 本节围绕“标题、摘要与关键词”展开，当前为最小可用草稿。",
+    "metadata": {
+      "section_key": "firstPage"
+    }
+  },
+  {
+    "memory_id": "a2b14e40-8a1f-4c80-aced-780505a20be7",
+    "task_id": "benchmark-parse-route-001",
+    "category": "paper_structure",
+    "text": "问题重述 城市交通拥堵治理问题\n背景：某市希望分析高峰时段拥堵成因并提出治理方案。",
+    "metadata": {
+      "section_key": "RepeatQues"
+    }
+  },
+  {
+    "memory_id": "b70393dc-678a-444f-9748-8566b86cd6dc",
+    "task_id": "benchmark-parse-route-001",
+    "category": "paper_structure",
+    "text": "问题分析 本节围绕“问题分析”展开，当前为最小可用草稿。",
+    "metadata": {
+      "section_key": "analysisQues"
+    }
+  },
+  {
+    "memory_id": "4356b372-afb5-4d66-acd3-9ab0583e6647",
+    "task_id": "benchmark-parse-route-001",
+    "category": "paper_structure",
+    "text": "模型假设 - 题目提供的数据真实可靠，且能代表研究对象的主要特征。\n- 未明确给出的外部冲击因素在建模周期内保持稳定。\n- 数据预处理不会改变总体规律，只用于消除明显异常与缺失。",
+    "metadata": {
+      "section_key": "modelAssumption"
+    }
+  },
+  {
+    "memory_id": "232e7bf5-6286-43a9-9c69-ecbe30d04842",
+    "task_id": "benchmark-parse-route-001",
+    "category": "paper_structure",
+    "text": "符号说明与数据预处理 本节围绕“符号说明与数据预处理”展开，当前为最小可用草稿。",
+    "metadata": {
+      "section_key": "symbol"
+    }
+  },
+  {
+    "memory_id": "e9ba1c00-a5fa-4d53-aae1-9856ab56f043",
+    "task_id": "benchmark-parse-route-001",
+    "category": "paper_structure",
+    "text": "描述性统计与EDA Mock code execution completed for eda.",
+    "metadata": {
+      "section_key": "eda"
+    }
+  },
+  {
+    "memory_id": "1ba7bde8-6877-4d49-8eeb-f0b9f5a0a308",
+    "task_id": "benchmark-parse-route-001",
+    "category": "paper_structure",
+    "text": "问题1模型的建立与求解 Mock code execution completed for ques1.",
+    "metadata": {
+      "section_key": "ques1"
+    }
+  },
+  {
+    "memory_id": "15eeb8ff-d631-4d52-8b07-dad4f2e7de01",
+    "task_id": "benchmark-parse-route-001",
+    "category": "paper_structure",
+    "text": "问题2模型的建立与求解 Mock code execution completed for ques2.",
+    "metadata": {
+      "section_key": "ques2"
+    }
+  },
+  {
+    "memory_id": "db6446ed-6338-4221-b4b3-bfc33f64043a",
+    "task_id": "benchmark-parse-route-001",
+    "category": "paper_structure",
+    "text": "敏感性分析 Mock code execution completed for sensitivity_analysis.",
+    "metadata": {
+      "section_key": "sensitivity_analysis"
+    }
+  },
+  {
+    "memory_id": "f2683919-af3d-4654-a93f-0807dadba956",
+    "task_id": "benchmark-parse-route-001",
+    "category": "paper_structure",
+    "text": "模型评价 本节围绕“模型评价”展开，当前为最小可用草稿。",
+    "metadata": {
+      "section_key": "judge"
+    }
+  },
+  {
+    "memory_id": "55eb139e-3a83-4b1a-a21e-faaf2c75a7ba",
+    "task_id": "benchmark-parse-route-001",
+    "category": "reference",
+    "text": "Mock Paper 1: 城市交通拥堵治理问题 城市交通拥堵治理问题",
+    "metadata": {
+      "reference_id": "cc44182f-de33-48ad-a80b-3dcbc89149ec"
+    }
+  },
+  {
+    "memory_id": "16d93914-84cb-4eea-a96a-8adf2ee72119",
+    "task_id": "benchmark-parse-route-001",
+    "category": "reference",
+    "text": "Mock Paper 2: 城市交通拥堵治理问题 城市交通拥堵治理问题",
+    "metadata": {
+      "reference_id": "447bd231-8e29-4ecf-9325-99a154d8d34d"
+    }
+  },
+  {
+    "memory_id": "c458078f-65b7-4d3e-b481-99479d35eb99",
+    "task_id": "benchmark-parse-route-001",
+    "category": "reference",
+    "text": "Mock Paper 3: 城市交通拥堵治理问题 城市交通拥堵治理问题",
+    "metadata": {
+      "reference_id": "0614b0a3-7ab2-4e1e-8fe4-a8508b2a0b31"
+    }
+  },
+  {
+    "memory_id": "9d2fff67-6da4-4a75-bd90-41f3475766ca",
+    "task_id": "benchmark-parse-route-001",
+    "category": "reference",
+    "text": "Mock Paper 4: 城市交通拥堵治理问题 城市交通拥堵治理问题",
+    "metadata": {
+      "reference_id": "c1a06fc3-da8c-499b-8980-047baded297e"
+    }
+  },
+  {
+    "memory_id": "f5218716-a657-438d-85f6-9fe074e13dfa",
+    "task_id": "benchmark-parse-route-001",
+    "category": "reference",
+    "text": "Mock Paper 5: 城市交通拥堵治理问题 城市交通拥堵治理问题",
+    "metadata": {
+      "reference_id": "79a29e10-768c-48d0-b671-9dd1d9d8d4c7"
+    }
+  },
+  {
+    "memory_id": "a37f1a59-8cd8-42b8-a100-3057fb1ee830",
+    "task_id": "benchmark-parse-route-001",
+    "category": "reference",
+    "text": "Mock Paper 1: 根据历史流量数据分析拥堵的主要影响因素。 根据历史流量数据分析拥堵的主要影响因素。",
+    "metadata": {
+      "reference_id": "9484828b-4763-4f86-9587-2708653683ea"
+    }
+  },
+  {
+    "memory_id": "01c67ae7-b51a-49e4-a6a8-55180ffbec2b",
+    "task_id": "benchmark-parse-route-001",
+    "category": "reference",
+    "text": "Mock Paper 2: 根据历史流量数据分析拥堵的主要影响因素。 根据历史流量数据分析拥堵的主要影响因素。",
+    "metadata": {
+      "reference_id": "d7958788-d94d-462f-9c5e-2cee72fe4513"
+    }
+  },
+  {
+    "memory_id": "b0e3466a-01b9-4201-8251-fcfe8961c65a",
+    "task_id": "benchmark-parse-route-001",
+    "category": "reference",
+    "text": "Mock Paper 3: 根据历史流量数据分析拥堵的主要影响因素。 根据历史流量数据分析拥堵的主要影响因素。",
+    "metadata": {
+      "reference_id": "e2e1421e-0f29-4a7e-97be-f7d5be3fc3e9"
+    }
+  },
+  {
+    "memory_id": "eeb5f752-ccdf-4371-ac6c-4e942f306a09",
+    "task_id": "benchmark-parse-route-001",
+    "category": "reference",
+    "text": "Mock Paper 4: 根据历史流量数据分析拥堵的主要影响因素。 根据历史流量数据分析拥堵的主要影响因素。",
+    "metadata": {
+      "reference_id": "1b561e5e-d9e7-470d-bb6f-558a50eab116"
+    }
+  },
+  {
+    "memory_id": "f56055e9-c6a8-4853-90ec-47cf3a756d84",
+    "task_id": "benchmark-parse-route-001",
+    "category": "reference",
+    "text": "Mock Paper 5: 根据历史流量数据分析拥堵的主要影响因素。 根据历史流量数据分析拥堵的主要影响因素。",
+    "metadata": {
+      "reference_id": "6f4e8738-b7d5-4f4d-9ff2-e7034108aac8"
+    }
+  },
+  {
+    "memory_id": "076530fb-58e0-4a25-9220-e05b4e6c86ff",
+    "task_id": "benchmark-parse-route-001",
+    "category": "reference",
+    "text": "Mock Paper 1: 设计一个能够预测未来一周高峰拥堵指数的模型。 设计一个能够预测未来一周高峰拥堵指数的模型。",
+    "metadata": {
+      "reference_id": "1ce182c1-91d5-4f19-aa16-5721bd5cbd1f"
+    }
+  },
+  {
+    "memory_id": "f9577756-0c1a-4a93-8e91-06a5d42f1a36",
+    "task_id": "benchmark-parse-route-001",
+    "category": "reference",
+    "text": "Mock Paper 2: 设计一个能够预测未来一周高峰拥堵指数的模型。 设计一个能够预测未来一周高峰拥堵指数的模型。",
+    "metadata": {
+      "reference_id": "7716ebd0-334c-4ee2-b99b-b2ca2aab7f9d"
+    }
+  },
+  {
+    "memory_id": "8db465c6-0fa5-4451-82c0-a6ec1e1f15fa",
+    "task_id": "benchmark-parse-route-001",
+    "category": "reference",
+    "text": "Mock Paper 3: 设计一个能够预测未来一周高峰拥堵指数的模型。 设计一个能够预测未来一周高峰拥堵指数的模型。",
+    "metadata": {
+      "reference_id": "69bd8e8c-91d3-4950-8767-1b7526a67292"
+    }
+  },
+  {
+    "memory_id": "d932ab6c-300c-47d3-a617-5c6d5edb1a0b",
+    "task_id": "benchmark-parse-route-001",
+    "category": "reference",
+    "text": "Mock Paper 4: 设计一个能够预测未来一周高峰拥堵指数的模型。 设计一个能够预测未来一周高峰拥堵指数的模型。",
+    "metadata": {
+      "reference_id": "8ad83ed1-4e77-4ac1-91ef-c88731591aff"
+    }
+  },
+  {
+    "memory_id": "662f508c-b635-4927-b3f5-ddb082d900bb",
+    "task_id": "benchmark-parse-route-001",
+    "category": "reference",
+    "text": "Mock Paper 5: 设计一个能够预测未来一周高峰拥堵指数的模型。 设计一个能够预测未来一周高峰拥堵指数的模型。",
+    "metadata": {
+      "reference_id": "bd106db0-cbb5-4456-8318-771d2df9eaf0"
+    }
+  }
+]

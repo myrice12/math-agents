@@ -1,0 +1,7 @@
+{
+  "case_id": "opt-001",
+  "title": "应急物资调度优化",
+  "input_problem_text": "应急物资调度优化\n背景：多个仓库需要向多个受灾点配送应急物资。\n问题一：在运输成本最小的前提下，确定配送方案。\n问题二：考虑道路中断概率后，评估调度方案的稳健性。",
+  "expected_question_count": 2,
+  "tags": ["optimization", "sensitivity"]
+}

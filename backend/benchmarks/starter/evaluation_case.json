@@ -1,0 +1,7 @@
+{
+  "case_id": "eval-001",
+  "title": "企业创新能力评价",
+  "input_problem_text": "企业创新能力评价\n背景：某园区需要建立企业创新能力评价体系。\n问题一：构建指标体系并完成企业排序。\n问题二：分析关键指标变化对排序结果的影响。",
+  "expected_question_count": 2,
+  "tags": ["evaluation", "citation"]
+}

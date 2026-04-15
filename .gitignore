@@ -1,0 +1,39 @@
+.vscode/
+backend/app/.DS_Store
+*.DS_Store
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+.idea/
+
+# Python
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/*.pyd
+**/venv/
+**/.venv/
+**/project/work_dir/*
+!**/project/work_dir/.gitkeep
+**/logs/
+
+# Node.js
+**/node_modules/
+**/dist/
+**/dist-ssr/
+**/*.local
+**/pnpm-lock.yaml
+**/package-lock.json
+**/yarn.lock
+
+# Environment
+**/.env
+**/.env.*
+!**/.env.example
+!**/.env.research.example
+
+# Editor
+**/.cursor/
+**/.idea/

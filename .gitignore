@@ -37,3 +37,5 @@ backend/app/.DS_Store
 # Editor
 **/.cursor/
 **/.idea/
+# Local design/plan notes (not published)
+docs/superpowers/

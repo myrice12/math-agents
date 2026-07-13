@@ -2,10 +2,13 @@
 
 本项目遵循 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/)，版本号遵循 [Semantic Versioning](https://semver.org/lang/zh-CN/)。
 
-## [Unreleased]
+## [0.2.0] - 2026-07-13
 
 ### Added
-- （实现过程中把已落地的门面项移到下方 0.2.0）
+- LICENSE、CHANGELOG、CONTRIBUTING、docs/getting-started.md
+
+### Changed
+- 重写根 README；更新 backend/pyproject.toml description
 
 ## [0.1.0] - 2026-07-13
 

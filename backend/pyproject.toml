@@ -1,7 +1,7 @@
 [project]
 name = "backend"
 version = "0.1.0"
-description = "Add your description here"
+description = "Math Agents backend: modular, recoverable research kernel for mathematical modeling."
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
